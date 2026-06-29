@@ -1,0 +1,117 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { apnaHero } from "@/lib/apna";
+import { durations, easings } from "@/lib/animations";
+import { Parallax } from "@/components/motion/parallax";
+
+const FG = "#faf5f0";
+const FG_MUTED = "rgba(250, 245, 240, 0.82)";
+
+const line = {
+  hidden: { opacity: 0, y: "0.6em" },
+  visible: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: durations.reveal,
+      ease: easings.reveal,
+      delay: 0.15 + i * 0.12,
+    },
+  }),
+};
+
+export function ApnaHero() {
+  return (
+    <section className="relative flex h-[100svh] min-h-[640px] w-full items-center justify-center overflow-hidden">
+      <Parallax className="absolute inset-0" amount={50}>
+        <Image
+          src={apnaHero.image.src}
+          alt={apnaHero.image.alt}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover"
+        />
+      </Parallax>
+
+      {/* Even vignette for a centered, cinematic composition */}
+      <div
+        aria-hidden
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(120% 90% at 50% 50%, rgba(40,24,18,0.3) 0%, rgba(40,24,18,0.55) 60%, rgba(40,24,18,0.78) 100%)",
+        }}
+      />
+
+      <div className="relative z-10 mx-auto flex max-w-[var(--container-max)] flex-col items-center px-[var(--container-padding)] text-center">
+        <motion.span
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: durations.slow, ease: easings.out }}
+          className="text-caption"
+          style={{ color: FG_MUTED }}
+        >
+          {apnaHero.eyebrow}
+        </motion.span>
+
+        <h1 className="mt-6 max-w-[18ch] font-display text-display" style={{ color: FG }}>
+          {apnaHero.headline.map((l, i) => (
+            <span key={l} className="block overflow-hidden">
+              <motion.span
+                custom={i}
+                variants={line}
+                initial="hidden"
+                animate="visible"
+                className="block"
+                style={{ color: FG }}
+              >
+                {l}
+              </motion.span>
+            </span>
+          ))}
+        </h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.55 }}
+          className="mt-7 max-w-[52ch] text-body-lg"
+          style={{ color: FG_MUTED }}
+        >
+          {apnaHero.copy}
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.72 }}
+          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
+        >
+          <Link
+            href={apnaHero.primaryCta.href}
+            className="inline-flex h-12 items-center justify-center rounded-[var(--radius-md)] px-7 text-button uppercase tracking-[0.04em] transition-transform hover:-translate-y-0.5"
+            style={{ backgroundColor: "var(--brand-apna-accent)", color: "#2b1812" }}
+          >
+            {apnaHero.primaryCta.label}
+          </Link>
+          <Link
+            href={apnaHero.secondaryCta.href}
+            className="group inline-flex items-center gap-2 text-nav transition-opacity hover:opacity-80"
+            style={{ color: FG }}
+          >
+            {apnaHero.secondaryCta.label}
+            <ArrowRight
+              className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+              strokeWidth={1.5}
+            />
+          </Link>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

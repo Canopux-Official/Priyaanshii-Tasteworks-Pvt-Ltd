@@ -1,0 +1,270 @@
+/**
+ * Priyaanshii Tasteworks — Design Tokens
+ * Warm, timeless hospitality palette. Editorial luxury.
+ */
+
+:root {
+  /* ─── Color: Core ─────────────────────────────────────────── */
+  --color-primary: #2c2418;
+  --color-primary-hover: #3d3428;
+  --color-primary-foreground: #faf7f2;
+
+  --color-secondary: #8b7355;
+  --color-secondary-hover: #7a6549;
+  --color-secondary-foreground: #faf7f2;
+
+  --color-accent: #9b4d3a;
+  --color-accent-hover: #874234;
+  --color-accent-foreground: #faf7f2;
+
+  --color-background: #fdfcfa;
+  --color-surface: #faf7f2;
+  --color-surface-elevated: #ffffff;
+
+  --color-text: #2c2418;
+  --color-text-secondary: #5c5248;
+  --color-text-muted: #8a8078;
+  --color-text-inverse: #faf7f2;
+
+  --color-border: #e8e2d9;
+  --color-border-strong: #d4cdc2;
+  --color-border-subtle: #f0ebe3;
+
+  --color-muted: #f3efe8;
+  --color-muted-foreground: #8a8078;
+
+  --color-success: #4a6b52;
+  --color-success-foreground: #faf7f2;
+  --color-success-muted: #e8f0ea;
+
+  --color-warning: #9a7b3c;
+  --color-warning-foreground: #faf7f2;
+  --color-warning-muted: #f5f0e4;
+
+  --color-error: #8b3a3a;
+  --color-error-foreground: #faf7f2;
+  --color-error-muted: #f5e8e8;
+
+  /* ─── Brand: Sukoon Tea Point ─────────────────────────────── */
+  --brand-sukoon-primary: #3d4f3a;
+  --brand-sukoon-accent: #7a8f6e;
+  --brand-sukoon-surface: #f6f8f4;
+
+  /* ─── Brand: Apna Adda ──────────────────────────────────────── */
+  --brand-apna-primary: #6b3a2a;
+  --brand-apna-accent: #c47a4a;
+  --brand-apna-surface: #faf5f0;
+
+  /* ─── Brand: Priyaanshii Catering ───────────────────────────── */
+  --brand-catering-primary: #2c2418;
+  --brand-catering-accent: #b8956a;
+  --brand-catering-surface: #f8f5f0;
+
+  /* ─── Typography: Scale (desktop) ───────────────────────────── */
+  --text-display-size: 4.5rem;
+  --text-display-line: 1.05;
+  --text-display-tracking: -0.03em;
+  --text-display-weight: 400;
+
+  --text-h1-size: 3rem;
+  --text-h1-line: 1.1;
+  --text-h1-tracking: -0.025em;
+  --text-h1-weight: 400;
+
+  --text-h2-size: 2.25rem;
+  --text-h2-line: 1.15;
+  --text-h2-tracking: -0.02em;
+  --text-h2-weight: 400;
+
+  --text-h3-size: 1.5rem;
+  --text-h3-line: 1.25;
+  --text-h3-tracking: -0.015em;
+  --text-h3-weight: 500;
+
+  --text-h4-size: 1.125rem;
+  --text-h4-line: 1.35;
+  --text-h4-tracking: -0.01em;
+  --text-h4-weight: 500;
+
+  --text-body-lg-size: 1.125rem;
+  --text-body-lg-line: 1.7;
+  --text-body-lg-tracking: 0;
+
+  --text-body-size: 1rem;
+  --text-body-line: 1.65;
+  --text-body-tracking: 0;
+
+  --text-small-size: 0.875rem;
+  --text-small-line: 1.55;
+  --text-small-tracking: 0.005em;
+
+  --text-caption-size: 0.75rem;
+  --text-caption-line: 1.5;
+  --text-caption-tracking: 0.02em;
+
+  --text-button-size: 0.875rem;
+  --text-button-line: 1;
+  --text-button-tracking: 0.04em;
+  --text-button-weight: 500;
+
+  --text-nav-size: 0.8125rem;
+  --text-nav-line: 1;
+  --text-nav-tracking: 0.06em;
+  --text-nav-weight: 500;
+
+  --text-max-width: 42rem;
+  --text-max-width-narrow: 32rem;
+  --text-max-width-wide: 56rem;
+
+  /* ─── Spacing (8px base) ────────────────────────────────────── */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+  --space-40: 10rem;
+  --space-48: 12rem;
+
+  --section-gap-sm: var(--space-16);
+  --section-gap-md: var(--space-24);
+  --section-gap-lg: var(--space-32);
+  --section-gap-xl: var(--space-48);
+
+  /* ─── Layout ────────────────────────────────────────────────── */
+  --container-max: 80rem;
+  --container-wide: 90rem;
+  --container-narrow: 48rem;
+  --container-padding: var(--space-6);
+  --grid-columns: 12;
+  --grid-gap: var(--space-6);
+
+  /* ─── Radius ────────────────────────────────────────────────── */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-full: 9999px;
+
+  /* ─── Shadows (minimal, natural) ────────────────────────────── */
+  --shadow-none: none;
+  --shadow-xs: 0 1px 2px 0 rgb(44 36 24 / 0.03);
+  --shadow-sm: 0 1px 3px 0 rgb(44 36 24 / 0.04), 0 1px 2px -1px rgb(44 36 24 / 0.03);
+  --shadow-md: 0 4px 6px -1px rgb(44 36 24 / 0.05), 0 2px 4px -2px rgb(44 36 24 / 0.03);
+  --shadow-lg: 0 10px 15px -3px rgb(44 36 24 / 0.06), 0 4px 6px -4px rgb(44 36 24 / 0.04);
+  --shadow-focus: 0 0 0 2px var(--color-background), 0 0 0 4px var(--color-primary);
+
+  /* ─── Motion ────────────────────────────────────────────────── */
+  --duration-instant: 100ms;
+  --duration-fast: 200ms;
+  --duration-normal: 350ms;
+  --duration-slow: 600ms;
+  --duration-reveal: 800ms;
+
+  --ease-default: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ─── Breakpoints (reference) ───────────────────────────────── */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  /* ─── shadcn/ui semantic aliases ────────────────────────────── */
+  --background: var(--color-background);
+  --foreground: var(--color-text);
+  --card: var(--color-surface-elevated);
+  --card-foreground: var(--color-text);
+  --popover: var(--color-surface-elevated);
+  --popover-foreground: var(--color-text);
+  --primary: var(--color-primary);
+  --primary-foreground: var(--color-primary-foreground);
+  --secondary: var(--color-muted);
+  --secondary-foreground: var(--color-text);
+  --accent: var(--color-accent);
+  --accent-foreground: var(--color-accent-foreground);
+  --destructive: var(--color-error);
+  --destructive-foreground: var(--color-error-foreground);
+  --border: var(--color-border);
+  --input: var(--color-border);
+  --ring: var(--color-primary);
+  --radius: var(--radius-md);
+}
+
+/* ─── Dark Mode ───────────────────────────────────────────────── */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #e8e0d4;
+    --color-primary-hover: #f5f0e8;
+    --color-primary-foreground: #1a1714;
+
+    --color-secondary: #b8a088;
+    --color-secondary-hover: #c9b49a;
+    --color-secondary-foreground: #1a1714;
+
+    --color-accent: #c47a6a;
+    --color-accent-hover: #d48a7a;
+    --color-accent-foreground: #1a1714;
+
+    --color-background: #1a1714;
+    --color-surface: #242018;
+    --color-surface-elevated: #2c2820;
+
+    --color-text: #f5f0e8;
+    --color-text-secondary: #c4bdb4;
+    --color-text-muted: #8a837a;
+    --color-text-inverse: #1a1714;
+
+    --color-border: #3d3830;
+    --color-border-strong: #524c44;
+    --color-border-subtle: #2c2820;
+
+    --color-muted: #2c2820;
+    --color-muted-foreground: #8a837a;
+
+    --color-success: #6b9a74;
+    --color-success-muted: #1e2a20;
+
+    --color-warning: #c4a05a;
+    --color-warning-muted: #2a2418;
+
+    --color-error: #c45a5a;
+    --color-error-muted: #2a1e1e;
+
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.2);
+    --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.25), 0 1px 2px -1px rgb(0 0 0 / 0.2);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.35), 0 4px 6px -4px rgb(0 0 0 / 0.25);
+    --shadow-focus: 0 0 0 2px var(--color-background), 0 0 0 4px var(--color-primary);
+  }
+}
+
+/* ─── Mobile Typography Scale ─────────────────────────────────── */
+@media (max-width: 767px) {
+  :root {
+    --text-display-size: 2.75rem;
+    --text-h1-size: 2.25rem;
+    --text-h2-size: 1.75rem;
+    --text-h3-size: 1.25rem;
+    --text-h4-size: 1rem;
+
+    --container-padding: var(--space-4);
+    --section-gap-sm: var(--space-12);
+    --section-gap-md: var(--space-16);
+    --section-gap-lg: var(--space-24);
+    --section-gap-xl: var(--space-32);
+  }
+}

@@ -1,0 +1,25 @@
+import type { MetadataRoute } from "next";
+import { siteConfig } from "@/lib/site";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date();
+
+  const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
+    { path: "/", priority: 1, changeFrequency: "monthly" },
+    { path: "/about", priority: 0.8, changeFrequency: "yearly" },
+    { path: "/sukoon", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/apna-adda", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/catering", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/gallery", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/contact", priority: 0.7, changeFrequency: "yearly" },
+    { path: "/privacy", priority: 0.3, changeFrequency: "yearly" },
+    { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
+  ];
+
+  return routes.map((route) => ({
+    url: `${siteConfig.url}${route.path}`,
+    lastModified: now,
+    changeFrequency: route.changeFrequency,
+    priority: route.priority,
+  }));
+}

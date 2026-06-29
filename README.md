@@ -1,36 +1,98 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Priyaanshii Tasteworks
+
+The official website for **Priyaanshii Tasteworks Pvt. Ltd.**, a premium hospitality group home to three brands:
+
+- **Sukoon Tea Point** — café & beverage house (`/sukoon`)
+- **Apna Adda** — family restaurant (`/apna-adda`)
+- **Priyaanshii Catering & Event Management** — catering & events (`/catering`)
+
+Built as an editorial, photography-led experience with a unified design system and per-brand personality.
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org) (App Router) + [React 19](https://react.dev)
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS v4](https://tailwindcss.com) with a custom design-token layer
+- [shadcn/ui](https://ui.shadcn.com) primitives (Radix UI)
+- [Framer Motion](https://www.framer.com/motion/) for restrained micro-interactions
+- [React Hook Form](https://react-hook-form.com) + [Zod](https://zod.dev) for forms
+- [Lucide](https://lucide.dev) icons
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `.env.example` to `.env.local` and adjust as needed:
 
-## Learn More
+```bash
+cp .env.example .env.local
+```
 
-To learn more about Next.js, take a look at the following resources:
+| Variable               | Description                                                        |
+| ---------------------- | ------------------------------------------------------------------ |
+| `NEXT_PUBLIC_SITE_URL` | Public base URL, used for canonical URLs, sitemap, robots, and OG. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/                  # App Router routes
+│   ├── about/            # About page
+│   ├── apna-adda/        # Apna Adda restaurant
+│   ├── catering/         # Catering & events
+│   ├── contact/          # Contact page
+│   ├── gallery/          # Gallery with lightbox
+│   ├── privacy/          # Privacy policy
+│   ├── sukoon/           # Sukoon Tea Point
+│   ├── terms/            # Terms & conditions
+│   ├── layout.tsx        # Root layout, global metadata + Organization schema
+│   ├── not-found.tsx     # 404 page
+│   ├── robots.ts         # robots.txt (generated)
+│   ├── sitemap.ts        # sitemap.xml (generated)
+│   └── opengraph-image.tsx
+├── components/
+│   ├── ui/               # Design-system primitives
+│   ├── layout/           # Container, Section, SectionHeader
+│   ├── motion/           # Reveal, Stagger, Parallax
+│   ├── site/             # Navbar, Footer, PageHero, SocialLinks, LegalLayout
+│   ├── seo/              # JSON-LD structured data
+│   ├── home/ sukoon/ apna/ catering/ gallery/ contact/  # page sections
+├── lib/                  # Content data + config (site.ts is the source of truth)
+└── styles/               # tokens.css
+```
 
-## Deploy on Vercel
+Site-wide configuration (company NAP, navigation, footer, socials) lives in [`src/lib/site.ts`](src/lib/site.ts).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Available Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Script          | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start the dev server     |
+| `npm run build` | Production build         |
+| `npm start`     | Run the production build  |
+| `npm run lint`  | Lint with ESLint         |
+
+## SEO
+
+- Per-page metadata, Open Graph, and Twitter cards
+- `Organization`, `LocalBusiness`/`Restaurant`/`CafeOrCoffeeShop`, and `BreadcrumbList` JSON-LD
+- Generated `sitemap.xml` and `robots.txt`
+- Dynamic Open Graph image at `/opengraph-image`
+
+## Deployment (Vercel)
+
+1. Push the repository to GitHub.
+2. Import the project into [Vercel](https://vercel.com/new).
+3. Set `NEXT_PUBLIC_SITE_URL` to your production domain.
+4. Deploy — no further configuration required.
+
+## Notes on Imagery
+
+Photography currently uses curated Unsplash images as production stand-ins. Replace the `src` values in the `src/lib/*.ts` content files with the group's own photography before launch.
