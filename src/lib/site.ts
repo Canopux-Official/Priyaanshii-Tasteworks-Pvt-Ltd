@@ -15,6 +15,12 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
     "https://priyaanshiitasteworks.com",
   ogImage: "/opengraph-image",
+  logo: {
+    src: "/logos/priyaanshii-tasteworks.png",
+    alt: "Priyaanshii Tasteworks",
+    width: 1136,
+    height: 1124,
+  },
   contact: {
     email: "hello@priyaanshiitasteworks.com",
     eventsEmail: "events@priyaanshiitasteworks.com",
@@ -50,6 +56,7 @@ export const primaryNav: { links: NavLink[]; cta: NavLink } = {
   links: [
     { label: "About", href: "/about" },
     { label: "Our Brands", href: "/#brands" },
+    { label: "Services", href: "/#services" },
     { label: "Experiences", href: "/#experiences" },
     { label: "Gallery", href: "/gallery" },
     { label: "Contact", href: "/contact" },

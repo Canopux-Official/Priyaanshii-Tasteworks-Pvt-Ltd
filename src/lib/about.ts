@@ -118,12 +118,12 @@ export const aboutLeadership: {
 } = {
   eyebrow: "A message from our founder",
   quote:
-    "I have always believed that hospitality is not an industry but an instinct — the simple wish to make someone feel at home. Everything we have built is an attempt to honour that instinct, at every table we are trusted with.",
-  author: "Priyaanshii",
+    "I have always believed that entrepreneurship is not about building businesses — it is about building trust. Every table we set, every cup we pour, and every celebration we host is a chance to prove that care, consistency, and courage can grow into something lasting. Priyaanshii Tasteworks began with that conviction, and it still guides every decision we make.",
+  author: "Mr. Manoranjan Rout",
   role: "Founder, Priyaanshii Tasteworks",
   image: {
-    src: u("1577219491135-ce391730fb2c", 1200),
-    alt: "A warm portrait setting representing the founder's hospitality",
+    src: "/about/manoranjan-rout-founder.png",
+    alt: "Mr. Manoranjan Rout, Founder of Priyaanshii Tasteworks",
   },
 };
 

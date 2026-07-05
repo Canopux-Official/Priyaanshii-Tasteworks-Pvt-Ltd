@@ -188,13 +188,13 @@ export default function AboutPage() {
         >
           <div className="mx-auto grid max-w-[var(--container-max)] grid-cols-1 items-center gap-x-12 gap-y-10 px-[var(--container-padding)] lg:grid-cols-12">
             <Reveal direction="right" distance={40} className="lg:col-span-5">
-              <figure className="relative aspect-[4/5] w-full overflow-hidden">
+              <figure className="relative aspect-[3/4] w-full overflow-hidden">
                 <Image
                   src={aboutLeadership.image.src}
                   alt={aboutLeadership.image.alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </figure>
             </Reveal>

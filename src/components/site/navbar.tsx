@@ -8,6 +8,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { primaryNav, type NavLink } from "@/lib/site";
 import { durations, easings } from "@/lib/animations";
+import { SiteLogo } from "@/components/site/site-logo";
 
 interface NavbarProps {
   links?: NavLink[];
@@ -18,6 +19,7 @@ interface NavbarProps {
 
 const HERO_FG = "#faf7f2";
 const HERO_FG_MUTED = "rgba(250, 247, 242, 0.72)";
+const HERO_TEXT_SHADOW = "0 1px 12px rgba(26, 23, 20, 0.45)";
 
 export function Navbar({
   links = primaryNav.links,
@@ -62,6 +64,9 @@ export function Navbar({
   const onLight = scrolled || open || !overHero;
 
   const isActive = (href: string) => {
+    // In-page anchor links (e.g. "/#brands") point to a section, not a page —
+    // they should never show the persistent active-page underline.
+    if (href.includes("#")) return false;
     const route = href.split("#")[0];
     if (route === "/") return pathname === "/";
     if (route === "") return false;
@@ -84,29 +89,32 @@ export function Navbar({
         Skip to content
       </a>
 
+      {/* Legibility scrim — only while transparent over the hero */}
+      <div
+        aria-hidden
+        className={cn(
+          "pointer-events-none absolute inset-x-0 top-0 h-32 transition-opacity duration-300",
+          onLight ? "opacity-0" : "opacity-100",
+        )}
+        style={{
+          background:
+            "linear-gradient(to bottom, rgba(26,23,20,0.55) 0%, rgba(26,23,20,0.28) 45%, rgba(26,23,20,0) 100%)",
+        }}
+      />
+
       <nav
         aria-label="Primary"
         className={cn(
-          "mx-auto flex w-full max-w-[var(--container-wide)] items-center justify-between px-[var(--container-padding)] transition-[height] duration-300",
+          "relative mx-auto flex w-full max-w-[var(--container-wide)] items-center justify-between px-[var(--container-padding)] transition-[height] duration-300",
           scrolled ? "h-16" : "h-20",
         )}
       >
         <Link
           href="/"
-          aria-label={`${"Priyaanshii Tasteworks"} home`}
-          className="font-display text-[1.35rem] leading-none tracking-[-0.02em] transition-opacity hover:opacity-80"
-          style={onLight ? undefined : { color: HERO_FG }}
+          aria-label="Priyaanshii Tasteworks home"
+          className="inline-flex shrink-0 items-center transition-opacity hover:opacity-85"
         >
-          Priyaanshii
-          <span
-            className={cn(
-              "ml-1.5 align-middle text-[0.6rem] uppercase tracking-[0.28em] transition-colors",
-              onLight && "text-text-muted",
-            )}
-            style={onLight ? undefined : { color: HERO_FG_MUTED }}
-          >
-            Tasteworks
-          </span>
+          <SiteLogo size="nav" priority />
         </Link>
 
         <ul className="hidden items-center gap-9 lg:flex">
@@ -125,7 +133,11 @@ export function Navbar({
                         : "text-text-secondary hover:text-foreground"
                       : "",
                   )}
-                  style={onLight ? undefined : { color: HERO_FG }}
+                  style={
+                    onLight
+                      ? undefined
+                      : { color: HERO_FG, textShadow: HERO_TEXT_SHADOW }
+                  }
                 >
                   {link.label}
                   <span
@@ -164,7 +176,14 @@ export function Navbar({
             aria-controls="mobile-menu"
             onClick={() => setOpen((v) => !v)}
             className="inline-flex h-11 w-11 items-center justify-center lg:hidden"
-            style={onLight ? undefined : { color: HERO_FG }}
+            style={
+              onLight
+                ? undefined
+                : {
+                    color: HERO_FG,
+                    filter: "drop-shadow(0 1px 8px rgba(26,23,20,0.45))",
+                  }
+            }
           >
             {open ? (
               <X className="h-6 w-6" strokeWidth={1.5} />

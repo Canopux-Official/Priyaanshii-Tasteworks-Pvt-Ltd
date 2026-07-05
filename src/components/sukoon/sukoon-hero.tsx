@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 import { sukoonHero } from "@/lib/sukoon";
 import { durations, easings } from "@/lib/animations";
 import { Parallax } from "@/components/motion/parallax";
+import { BrandLogo } from "@/components/site/brand-logo";
 
 const FG = "#f6f8f4";
 const FG_MUTED = "rgba(246, 248, 244, 0.82)";
@@ -49,17 +50,16 @@ export function SukoonHero() {
       />
 
       <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col justify-end px-[var(--container-padding)] pb-16 sm:pb-20 lg:pb-28">
-        <motion.span
+        <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.slow, ease: easings.out }}
-          className="text-caption"
-          style={{ color: FG_MUTED }}
+          className="mb-6"
         >
-          {sukoonHero.eyebrow}
-        </motion.span>
+          <BrandLogo brand="sukoon" size="hero" onDark />
+        </motion.div>
 
-        <h1 className="mt-5 max-w-[14ch] font-display text-display" style={{ color: FG }}>
+        <h1 className="max-w-[14ch] font-display text-display" style={{ color: FG }}>
           {sukoonHero.headline.map((l, i) => (
             <span key={l} className="block overflow-hidden">
               <motion.span

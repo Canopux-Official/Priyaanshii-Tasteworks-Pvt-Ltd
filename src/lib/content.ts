@@ -20,10 +20,10 @@ export const hero: {
 } = {
   image: {
     src: u("1414235077428-338989a2e8c0", 2000),
-    alt: "A warmly lit dining room with guests gathered around a long table",
+    alt: "A happy family gathered around a table, enjoying a meal together",
   },
   eyebrow: "Priyaanshii Tasteworks",
-  headline: ["Three Brands.", "One Passion", "for Great Food."],
+  headline: ["One Passion.", "Many Experiences.", "for Great Food."],
   copy: "A family of hospitality experiences — a tea house, a family table, and a catering studio — bound together by a single belief: that the way we feed people is the way we care for them.",
 };
 
@@ -116,19 +116,28 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
-    title: "Morning Tea",
-    caption: "First light, first cup",
-    image: { src: u("1571934811356-5cc061b6821f", 1000), alt: "A pot of tea being poured into a cup at sunrise" },
+    title: "Wedding Banquet",
+    caption: "Tables set with care",
+    image: {
+      src: u("1519225421980-715cb0215aed", 1000),
+      alt: "An elegantly styled wedding banquet with refined table settings",
+    },
   },
   {
-    title: "Family Lunch",
-    caption: "The long table",
-    image: { src: u("1467003909585-2f8a72700288", 1000), alt: "Friends sharing a generous lunch together" },
+    title: "Buffet Service",
+    caption: "Crafted at scale",
+    image: {
+      src: u("1530062845289-9109b2c9c868", 1000),
+      alt: "A beautifully presented catering buffet spread at an event",
+    },
   },
   {
-    title: "Evening Coffee",
-    caption: "The unhurried hour",
-    image: { src: u("1461023058943-07fcbe16d735", 1000), alt: "A cup of coffee on a café table in the evening" },
+    title: "Live Counters",
+    caption: "Food in motion",
+    image: {
+      src: u("1556910103-1c02745aae4d", 1000),
+      alt: "A live food counter with chefs serving guests at an event",
+    },
   },
   {
     title: "Birthday Celebration",
@@ -146,6 +155,85 @@ export const experiences: Experience[] = [
     image: { src: u("1511795409834-ef04bbd61622", 1000), alt: "A well-organised corporate gathering" },
   },
 ];
+
+export interface ServiceItem {
+  name: string;
+  description: string;
+}
+
+export interface ServiceGroup {
+  id: string;
+  title: string;
+  subtitle: string;
+  href: string;
+  ctaLabel: string;
+  items: ServiceItem[];
+}
+
+export const services: {
+  eyebrow: string;
+  heading: string;
+  intro: string;
+  groups: ServiceGroup[];
+} = {
+  eyebrow: "Our Services",
+  heading: "Everything we do, under one roof.",
+  intro:
+    "From a quiet morning cup to a thousand-guest celebration — Priyaanshii Tasteworks brings together event management and two beloved dining houses.",
+  groups: [
+    {
+      id: "events",
+      title: "Event Management",
+      subtitle: "Priyaanshii Catering & Events",
+      href: "/catering",
+      ctaLabel: "Plan your event",
+      items: [
+        { name: "Weddings", description: "Full-day orchestration from ceremony to farewell" },
+        { name: "Receptions", description: "Grand arrivals, toasts, and seamless flow" },
+        { name: "Engagement Ceremonies", description: "Intimate celebrations, thoughtfully staged" },
+        { name: "Birthday Celebrations", description: "Milestones made memorable at any scale" },
+        { name: "Corporate Events", description: "Polished, punctual, and professionally hosted" },
+        { name: "Social Gatherings", description: "Anniversaries, reunions, and good company" },
+        { name: "Outdoor Events", description: "Open-air celebrations with full coordination" },
+        { name: "Private Functions", description: "Discreet, bespoke occasions at home or venue" },
+      ],
+    },
+    {
+      id: "sukoon",
+      title: "Sukoon Tea Point",
+      subtitle: "Café & Beverage House",
+      href: "/sukoon",
+      ctaLabel: "Visit Sukoon",
+      items: [
+        { name: "Premium Teas", description: "Single-estate brews, poured with care" },
+        { name: "Specialty Coffee", description: "Slow espresso and filter, made to order" },
+        { name: "Cold Coffee & Shakes", description: "Cool, creamy companions for warm afternoons" },
+        { name: "Mocktails", description: "Refreshing, layered, alcohol-free" },
+        { name: "Fresh Bakery", description: "Croissants, cakes, cookies, and daily bakes" },
+        { name: "Light Bites", description: "Sandwiches, puffs, and savoury snacks" },
+        { name: "Seasonal Specials", description: "A rotating menu that follows the calendar" },
+        { name: "Café Dining", description: "A calm space for unhurried mornings and pauses" },
+      ],
+    },
+    {
+      id: "apna-adda",
+      title: "Apna Adda",
+      subtitle: "Family Restaurant",
+      href: "/apna-adda",
+      ctaLabel: "Discover Apna Adda",
+      items: [
+        { name: "North Indian", description: "Slow gravies, warm breads, familiar comfort" },
+        { name: "South Indian", description: "Crisp dosas, idlis, and light classics" },
+        { name: "Tandoor & Kebabs", description: "Charred over open flame, served hot" },
+        { name: "Chinese & Indo-Chinese", description: "Wok-tossed favourites for the table" },
+        { name: "Biryani", description: "Layered, fragrant, and generously portioned" },
+        { name: "Family Gatherings", description: "Tables built for generations eating together" },
+        { name: "Group & Party Dining", description: "Birthdays, weekends, and celebrations" },
+        { name: "Desserts & Beverages", description: "A sweet close and cooling drinks" },
+      ],
+    },
+  ],
+};
 
 export interface Value {
   title: string;

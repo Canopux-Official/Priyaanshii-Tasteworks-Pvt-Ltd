@@ -7,6 +7,7 @@ import { ArrowRight } from "lucide-react";
 import { apnaHero } from "@/lib/apna";
 import { durations, easings } from "@/lib/animations";
 import { Parallax } from "@/components/motion/parallax";
+import { BrandLogo } from "@/components/site/brand-logo";
 
 const FG = "#faf5f0";
 const FG_MUTED = "rgba(250, 245, 240, 0.82)";
@@ -49,17 +50,16 @@ export function ApnaHero() {
       />
 
       <div className="relative z-10 mx-auto flex max-w-[var(--container-max)] flex-col items-center px-[var(--container-padding)] text-center">
-        <motion.span
+        <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.slow, ease: easings.out }}
-          className="text-caption"
-          style={{ color: FG_MUTED }}
+          className="mb-8"
         >
-          {apnaHero.eyebrow}
-        </motion.span>
+          <BrandLogo brand="apna-adda" size="hero" onDark />
+        </motion.div>
 
-        <h1 className="mt-6 max-w-[18ch] font-display text-display" style={{ color: FG }}>
+        <h1 className="max-w-[18ch] font-display text-display" style={{ color: FG }}>
           {apnaHero.headline.map((l, i) => (
             <span key={l} className="block overflow-hidden">
               <motion.span

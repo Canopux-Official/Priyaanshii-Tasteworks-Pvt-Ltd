@@ -1,11 +1,31 @@
 export type BrandId = "parent" | "sukoon" | "apna-adda" | "catering";
 
+export type BrandLogoId = "sukoon" | "apna-adda";
+
 export interface Brand {
   id: BrandId;
   name: string;
   tagline: string;
   description: string;
 }
+
+export const brandLogos: Record<
+  BrandLogoId,
+  { src: string; alt: string; width: number; height: number }
+> = {
+  sukoon: {
+    src: "/logos/sukoon-tea-point.png",
+    alt: "Sukoon Tea Point by Apna Adda",
+    width: 512,
+    height: 512,
+  },
+  "apna-adda": {
+    src: "/logos/apna-adda.png",
+    alt: "Apna Adda Cafe and Restaurant",
+    width: 640,
+    height: 400,
+  },
+};
 
 export const brands: Record<BrandId, Brand> = {
   parent: {

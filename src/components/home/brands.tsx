@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { brandFeatures } from "@/lib/content";
 import { apnaOnLight } from "@/lib/apna";
 import { Reveal } from "@/components/motion/reveal";
+import { BrandLogo } from "@/components/site/brand-logo";
 
 const [sukoon, apnaAdda, catering] = brandFeatures;
 
@@ -97,7 +98,9 @@ export function Brands() {
             <span className="mt-6 block text-caption text-accent">
               {sukoon.category}
             </span>
-            <h3 className="mt-3 font-display text-h2">{sukoon.name}</h3>
+            <div className="mt-4">
+              <BrandLogo brand="sukoon" size="md" />
+            </div>
             <p className="mt-5 text-body text-text-secondary">
               {sukoon.description}
             </p>
@@ -121,9 +124,9 @@ export function Brands() {
                   <span className="block text-caption text-[var(--brand-apna-primary)]">
                     {apnaAdda.category}
                   </span>
-                  <h3 className="mt-2 font-display text-h2 text-[var(--brand-apna-primary)]">
-                    {apnaAdda.name}
-                  </h3>
+                  <div className="mt-4">
+                    <BrandLogo brand="apna-adda" size="md" />
+                  </div>
                 </div>
               </div>
             </Reveal>
