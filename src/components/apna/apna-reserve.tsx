@@ -1,6 +1,7 @@
 import { MapPin, Clock, Phone, Mail } from "lucide-react";
 import { apnaReserve } from "@/lib/apna";
 import { Reveal } from "@/components/motion/reveal";
+import { LocationMap } from "@/components/site/location-map";
 import { ReservationForm } from "./reservation-form";
 
 export function ApnaReserve() {
@@ -89,29 +90,13 @@ export function ApnaReserve() {
               </Reveal>
             </dl>
 
-            {/* Map placeholder */}
             <Reveal delay={0.15}>
-              <div
-                className="relative mt-8 flex aspect-[16/9] w-full items-center justify-center overflow-hidden border border-border"
-                style={{
-                  backgroundColor: "#f3ece6",
-                  backgroundImage:
-                    "linear-gradient(rgba(107,58,42,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(107,58,42,0.06) 1px, transparent 1px)",
-                  backgroundSize: "32px 32px",
-                }}
-              >
-                <div className="flex flex-col items-center gap-3 text-center">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-apna-primary)]">
-                    <MapPin
-                      className="h-5 w-5 text-[#faf5f0]"
-                      strokeWidth={1.5}
-                    />
-                  </span>
-                  <span className="text-caption text-text-muted">
-                    Google Map · Embed coming soon
-                  </span>
-                </div>
-              </div>
+              <LocationMap
+                variant="inline"
+                aspectClass="aspect-[16/9]"
+                className="mt-8"
+                title="Map showing the location of Apna Adda"
+              />
             </Reveal>
           </div>
 

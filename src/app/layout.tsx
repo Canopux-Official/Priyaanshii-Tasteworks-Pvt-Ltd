@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     "café",
     "Sukoon Tea Point",
     "Apna Adda",
-    "Pune",
+    "Odisha",
   ],
   authors: [{ name: siteConfig.legalName }],
   creator: siteConfig.legalName,

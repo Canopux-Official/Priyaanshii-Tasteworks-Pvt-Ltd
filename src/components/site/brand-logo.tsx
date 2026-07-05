@@ -6,22 +6,19 @@ const sizes = {
   sm: "h-12 w-auto max-w-[140px]",
   md: "h-16 w-auto max-w-[200px]",
   lg: "h-24 w-auto max-w-[280px]",
-  hero: "h-28 w-auto max-w-[min(90vw,320px)] sm:h-32 sm:max-w-[360px]",
+  hero: "h-28 w-auto max-w-[11.25rem] object-contain sm:h-32 sm:max-w-[13rem]",
 } as const;
 
 interface BrandLogoProps {
   brand: BrandLogoId;
   size?: keyof typeof sizes;
   className?: string;
-  /** When true, adds a subtle backdrop so logos read on photography. */
-  onDark?: boolean;
 }
 
 export function BrandLogo({
   brand,
   size = "md",
   className,
-  onDark = false,
 }: BrandLogoProps) {
   const logo = brandLogos[brand];
 
@@ -29,7 +26,6 @@ export function BrandLogo({
     <div
       className={cn(
         "relative inline-flex shrink-0 items-center justify-center",
-        onDark && "rounded-[var(--radius-md)] bg-black/35 px-4 py-3 backdrop-blur-sm",
         className,
       )}
     >

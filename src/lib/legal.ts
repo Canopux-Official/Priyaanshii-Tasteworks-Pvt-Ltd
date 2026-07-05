@@ -109,7 +109,7 @@ export const termsSections: { intro: string; sections: LegalSection[] } = {
     {
       heading: "Governing Law",
       paragraphs: [
-        "These terms are governed by the laws of India, and any disputes shall be subject to the exclusive jurisdiction of the courts of Pune, Maharashtra.",
+        "These terms are governed by the laws of India, and any disputes shall be subject to the exclusive jurisdiction of the courts of Bhadrak, Odisha.",
       ],
     },
     {

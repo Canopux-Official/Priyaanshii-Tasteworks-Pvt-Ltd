@@ -1,6 +1,7 @@
 import { Phone, Mail } from "lucide-react";
 import { cateringInquiry } from "@/lib/catering";
 import { Reveal } from "@/components/motion/reveal";
+import { LocationMap } from "@/components/site/location-map";
 import { InquiryForm } from "./inquiry-form";
 
 export function CateringInquiry() {
@@ -53,6 +54,15 @@ export function CateringInquiry() {
                   </a>
                 </div>
               </div>
+            </Reveal>
+
+            <Reveal delay={0.15}>
+              <LocationMap
+                variant="inline"
+                aspectClass="aspect-[16/9]"
+                className="mt-10"
+                title="Map showing the location of Priyaanshii Catering & Events"
+              />
             </Reveal>
           </div>
 

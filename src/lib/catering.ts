@@ -230,7 +230,7 @@ export const cateringInquiry: {
   eyebrow: "Event inquiry",
   heading: "Let's begin with the details.",
   copy: "Share a little about your occasion and our events team will be in touch within one business day to start the conversation.",
-  phone: "+91 98765 00000",
+  phone: "+91 9699821829",
   email: "events@priyaanshiitasteworks.com",
 };
 

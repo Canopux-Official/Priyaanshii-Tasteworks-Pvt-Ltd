@@ -5,6 +5,7 @@ import { Footer } from "@/components/site/footer";
 import { Reveal } from "@/components/motion/reveal";
 import { SocialLinks } from "@/components/site/social-links";
 import { ContactForm } from "@/components/contact/contact-form";
+import { LocationMap } from "@/components/site/location-map";
 import { BreadcrumbSchema } from "@/components/seo/structured-data";
 import { siteConfig } from "@/lib/site";
 
@@ -23,9 +24,6 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   const { contact, hours } = siteConfig;
-  const mapsQuery = encodeURIComponent(
-    `${contact.address.line1}, ${contact.address.line2}, ${contact.address.postalCode}`,
-  );
 
   return (
     <>
@@ -129,18 +127,7 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* Map */}
-        <section aria-label="Our location" className="border-t border-border">
-          <div className="relative h-[42vh] min-h-[340px] w-full overflow-hidden bg-surface">
-            <iframe
-              title="Map showing the location of Priyaanshii Tasteworks"
-              src={`https://www.google.com/maps?q=${mapsQuery}&output=embed`}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="h-full w-full border-0 grayscale-[0.2]"
-            />
-          </div>
-        </section>
+        <LocationMap />
       </main>
       <Footer />
       <BreadcrumbSchema

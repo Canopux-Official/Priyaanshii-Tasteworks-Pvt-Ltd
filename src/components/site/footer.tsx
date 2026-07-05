@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig, footerNav, legalLinks } from "@/lib/site";
 import { SocialLinks } from "./social-links";
-import { SiteLogo } from "./site-logo";
+import { SiteLogoLockup } from "./site-logo-lockup";
 
 function FooterColumn({
   title,
@@ -44,9 +44,9 @@ export function Footer() {
               className="inline-flex transition-opacity hover:opacity-85"
               aria-label="Priyaanshii Tasteworks home"
             >
-              <SiteLogo size="footer" />
+              <SiteLogoLockup variant="footer" />
             </Link>
-            <p className="mt-5 max-w-[34ch] text-body text-text-secondary">
+            <p className="mt-4 max-w-[34ch] text-body text-text-secondary">
               {siteConfig.shortDescription}
             </p>
             <SocialLinks className="mt-7" />

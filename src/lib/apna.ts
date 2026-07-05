@@ -225,12 +225,12 @@ export const apnaReserve: {
   eyebrow: "Reserve your table",
   heading: "Join us for your next meal.",
   copy: "Tell us when you're coming and how many we're setting for. We'll take care of the rest — and we'll be in touch shortly to confirm.",
-  address: ["Apna Adda Family Restaurant", "48 Garden Road, Koregaon Park", "Pune 411001"],
+  address: ["Apna Adda Cafe and Restaurant", "Randia, Barapada", "Opp. BP Petrol Pump, 756113"],
   hours: [
     { days: "Monday – Friday", time: "12:00 — 23:00" },
     { days: "Saturday – Sunday", time: "11:30 — 23:30" },
   ],
-  phone: "+91 98765 12345",
+  phone: "+91 9699821829",
   email: "table@apnaadda.com",
 };
 

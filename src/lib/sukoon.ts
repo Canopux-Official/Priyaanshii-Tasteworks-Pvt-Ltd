@@ -102,7 +102,10 @@ export const sukoonDrinks: { eyebrow: string; heading: string; categories: Drink
     {
       name: "Mocktails",
       note: "Bright, botanical, alcohol-free",
-      image: { src: u("1551024601-bec78aea704b", 1000), alt: "A refreshing citrus mocktail with garnish" },
+      image: {
+        src: u("1654796604714-ecfb64903d8a", 1000),
+        alt: "A tall glass of orange mocktail with fresh garnish",
+      },
     },
     {
       name: "Milkshakes",
@@ -240,15 +243,15 @@ export const sukoonVisit: {
 } = {
   eyebrow: "Find us",
   heading: "Visit Sukoon.",
-  address: ["Sukoon Tea Point", "12 Linden Lane, Civil Lines", "Near City Garden, Pune 411001"],
+  address: ["Sukoon Tea Point", "Randia, Barapada", "Opp. BP Petrol Pump, 756113"],
   hours: [
     { days: "Monday – Thursday", time: "8:00 — 22:30" },
     { days: "Friday – Saturday", time: "8:00 — 23:30" },
     { days: "Sunday", time: "9:00 — 22:00" },
   ],
-  phone: "+91 98765 43210",
+  phone: "+91 9699821829",
   email: "hello@sukoonteapoint.com",
-  parking: "Complimentary valet after 6pm · Street parking along Linden Lane",
+  parking: "Parking available near the premises",
   image: {
     src: u("1554118811-1e0d58224f24", 1200),
     alt: "The welcoming entrance of Sukoon Tea Point",

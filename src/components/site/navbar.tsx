@@ -8,13 +8,15 @@ import { AnimatePresence, motion } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { primaryNav, type NavLink } from "@/lib/site";
 import { durations, easings } from "@/lib/animations";
-import { SiteLogo } from "@/components/site/site-logo";
+import { SiteLogoLockup } from "@/components/site/site-logo-lockup";
 
 interface NavbarProps {
   links?: NavLink[];
   cta?: NavLink;
   /** When true, the bar starts transparent over a hero and turns solid on scroll. */
   overHero?: boolean;
+  /** Hides parent brand in the navbar until the user scrolls (Sukoon page). */
+  revealBrandOnScroll?: boolean;
 }
 
 const HERO_FG = "#faf7f2";
@@ -25,6 +27,7 @@ export function Navbar({
   links = primaryNav.links,
   cta = primaryNav.cta,
   overHero = true,
+  revealBrandOnScroll = false,
 }: NavbarProps = {}) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -62,6 +65,7 @@ export function Navbar({
   }, [open]);
 
   const onLight = scrolled || open || !overHero;
+  const showBrand = !revealBrandOnScroll || onLight;
 
   const isActive = (href: string) => {
     // In-page anchor links (e.g. "/#brands") point to a section, not a page —
@@ -94,7 +98,7 @@ export function Navbar({
         aria-hidden
         className={cn(
           "pointer-events-none absolute inset-x-0 top-0 h-32 transition-opacity duration-300",
-          onLight ? "opacity-0" : "opacity-100",
+          onLight || (revealBrandOnScroll && !showBrand) ? "opacity-0" : "opacity-100",
         )}
         style={{
           background:
@@ -112,9 +116,14 @@ export function Navbar({
         <Link
           href="/"
           aria-label="Priyaanshii Tasteworks home"
-          className="inline-flex shrink-0 items-center transition-opacity hover:opacity-85"
+          aria-hidden={!showBrand}
+          tabIndex={showBrand ? undefined : -1}
+          className={cn(
+            "inline-flex shrink-0 transition-opacity duration-300 hover:opacity-85",
+            !showBrand && "pointer-events-none opacity-0",
+          )}
         >
-          <SiteLogo size="nav" priority />
+          <SiteLogoLockup variant="nav" onLight={onLight} priority />
         </Link>
 
         <ul className="hidden items-center gap-9 lg:flex">
@@ -202,7 +211,10 @@ export function Navbar({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: durations.normal, ease: easings.out }}
-            className="fixed inset-0 top-16 z-40 bg-background lg:hidden"
+            className={cn(
+              "fixed inset-0 z-40 bg-background lg:hidden",
+              scrolled ? "top-16" : "top-20",
+            )}
           >
             <motion.ul
               className="flex flex-col gap-1 px-[var(--container-padding)] py-6"

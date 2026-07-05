@@ -27,7 +27,7 @@ const line = {
 
 export function SukoonHero() {
   return (
-    <section className="relative h-[100svh] min-h-[620px] w-full overflow-hidden">
+    <section className="relative flex h-[100svh] min-h-[640px] w-full items-center justify-center overflow-hidden">
       <Parallax className="absolute inset-0" amount={50}>
         <Image
           src={sukoonHero.image.src}
@@ -39,27 +39,27 @@ export function SukoonHero() {
         />
       </Parallax>
 
-      {/* Soft directional scrim, weighted to the lower-left */}
+      {/* Even vignette for a centered, cinematic composition */}
       <div
         aria-hidden
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(to top, rgba(28,33,26,0.78) 0%, rgba(28,33,26,0.25) 42%, rgba(28,33,26,0.1) 100%)",
+            "radial-gradient(120% 90% at 50% 50%, rgba(28,33,26,0.3) 0%, rgba(28,33,26,0.55) 60%, rgba(28,33,26,0.78) 100%)",
         }}
       />
 
-      <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col justify-end px-[var(--container-padding)] pb-16 sm:pb-20 lg:pb-28">
+      <div className="relative z-10 mx-auto flex max-w-[var(--container-max)] flex-col items-center px-[var(--container-padding)] text-center">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.slow, ease: easings.out }}
-          className="mb-6"
+          className="mb-8"
         >
-          <BrandLogo brand="sukoon" size="hero" onDark />
+          <BrandLogo brand="sukoon" size="hero" />
         </motion.div>
 
-        <h1 className="max-w-[14ch] font-display text-display" style={{ color: FG }}>
+        <h1 className="max-w-[18ch] font-display text-display" style={{ color: FG }}>
           {sukoonHero.headline.map((l, i) => (
             <span key={l} className="block overflow-hidden">
               <motion.span
@@ -80,7 +80,7 @@ export function SukoonHero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.55 }}
-          className="mt-7 max-w-[48ch] text-body-lg"
+          className="mt-7 max-w-[52ch] text-body-lg"
           style={{ color: FG_MUTED }}
         >
           {sukoonHero.copy}
@@ -90,7 +90,7 @@ export function SukoonHero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.72 }}
-          className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4"
+          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
         >
           <Link
             href={sukoonHero.primaryCta.href}

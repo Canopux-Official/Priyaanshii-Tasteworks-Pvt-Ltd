@@ -1,6 +1,7 @@
 import { MapPin, Clock, Phone, Mail, Car } from "lucide-react";
 import { sukoonVisit, sukoonOnLight } from "@/lib/sukoon";
 import { Reveal } from "@/components/motion/reveal";
+import { LocationMap } from "@/components/site/location-map";
 
 export function SukoonVisit() {
   return (
@@ -131,26 +132,12 @@ export function SukoonVisit() {
             </dl>
           </div>
 
-          {/* Map placeholder */}
           <Reveal direction="left" distance={40} className="lg:col-span-6 lg:col-start-7">
-            <div
-              className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden border border-border"
-              style={{
-                backgroundColor: "#eef1ea",
-                backgroundImage:
-                  "linear-gradient(rgba(61,79,58,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(61,79,58,0.06) 1px, transparent 1px)",
-                backgroundSize: "32px 32px",
-              }}
-            >
-              <div className="flex flex-col items-center gap-3 text-center">
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-sukoon-primary)]">
-                  <MapPin className="h-5 w-5 text-[#f6f8f4]" strokeWidth={1.5} />
-                </span>
-                <span className="text-caption" style={{ color: sukoonOnLight.textMuted }}>
-                  Google Map · Embed coming soon
-                </span>
-              </div>
-            </div>
+            <LocationMap
+              variant="inline"
+              aspectClass="aspect-[4/3]"
+              title="Map showing the location of Sukoon Tea Point"
+            />
           </Reveal>
         </div>
       </div>

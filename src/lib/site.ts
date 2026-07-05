@@ -6,6 +6,7 @@
 export const siteConfig = {
   name: "Priyaanshii Tasteworks",
   legalName: "Priyaanshii Tasteworks Pvt. Ltd.",
+  logoCaption: "Priyaanshii Tasteworks",
   shortDescription:
     "A family of hospitality experiences — crafted with warmth, served with care.",
   description:
@@ -24,15 +25,17 @@ export const siteConfig = {
   contact: {
     email: "hello@priyaanshiitasteworks.com",
     eventsEmail: "events@priyaanshiitasteworks.com",
-    phone: "+91 98765 43210",
-    phoneHref: "+919876543210",
+    phone: "+91 9699821829",
+    phoneHref: "+919699821829",
     address: {
-      line1: "3rd Floor, Orchard House",
-      line2: "Boat Club Road, Pune",
-      region: "Maharashtra",
-      postalCode: "411001",
+      line1: "Randia, Barapada",
+      line2: "Opp. BP Petrol Pump",
+      region: "Odisha",
+      postalCode: "756113",
       country: "India",
     },
+    /** Google Maps search / Plus Code for embed and directions */
+    mapsQuery: "3CJP+W7 Barapada, Odisha",
   },
   hours: [
     { days: "Monday – Friday", time: "9:30 — 18:30" },

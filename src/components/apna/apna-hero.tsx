@@ -56,7 +56,7 @@ export function ApnaHero() {
           transition={{ duration: durations.slow, ease: easings.out }}
           className="mb-8"
         >
-          <BrandLogo brand="apna-adda" size="hero" onDark />
+          <BrandLogo brand="apna-adda" size="hero" />
         </motion.div>
 
         <h1 className="max-w-[18ch] font-display text-display" style={{ color: FG }}>

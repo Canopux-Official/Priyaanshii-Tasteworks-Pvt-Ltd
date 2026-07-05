@@ -7,10 +7,10 @@ import { ArrowRight } from "lucide-react";
 import { cateringHero } from "@/lib/catering";
 import { durations, easings } from "@/lib/animations";
 import { Parallax } from "@/components/motion/parallax";
+import { BrandLogo } from "@/components/site/brand-logo";
 
 const FG = "#f8f5f0";
 const FG_MUTED = "rgba(248, 245, 240, 0.82)";
-const GOLD = "#b8956a";
 
 const line = {
   hidden: { opacity: 0, y: "0.6em" },
@@ -27,7 +27,7 @@ const line = {
 
 export function CateringHero() {
   return (
-    <section className="relative h-[100svh] min-h-[640px] w-full overflow-hidden">
+    <section className="relative flex h-[100svh] min-h-[640px] w-full items-center justify-center overflow-hidden">
       <Parallax className="absolute inset-0" amount={50}>
         <Image
           src={cateringHero.image.src}
@@ -39,36 +39,27 @@ export function CateringHero() {
         />
       </Parallax>
 
-      {/* Refined directional scrim */}
+      {/* Refined vignette for a centered, cinematic composition */}
       <div
         aria-hidden
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(to top, rgba(26,23,20,0.82) 0%, rgba(26,23,20,0.35) 45%, rgba(26,23,20,0.2) 100%)",
+            "radial-gradient(120% 90% at 50% 50%, rgba(26,23,20,0.3) 0%, rgba(26,23,20,0.55) 60%, rgba(26,23,20,0.78) 100%)",
         }}
       />
 
-      <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col justify-end px-[var(--container-padding)] pb-16 sm:pb-20 lg:pb-28">
+      <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col items-center justify-center px-[var(--container-padding)] text-center">
         <motion.div
-          initial={{ opacity: 0, scaleX: 0 }}
-          animate={{ opacity: 1, scaleX: 1 }}
-          transition={{ duration: durations.slow, ease: easings.out }}
-          className="mb-8 h-px w-16 origin-left"
-          style={{ backgroundColor: GOLD }}
-        />
-
-        <motion.span
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: durations.slow, ease: easings.out, delay: 0.1 }}
-          className="text-caption"
-          style={{ color: FG_MUTED }}
+          transition={{ duration: durations.slow, ease: easings.out }}
+          className="mb-8"
         >
-          {cateringHero.eyebrow}
-        </motion.span>
+          <BrandLogo brand="catering" size="hero" />
+        </motion.div>
 
-        <h1 className="mt-5 max-w-[16ch] font-display text-display" style={{ color: FG }}>
+        <h1 className="max-w-[18ch] font-display text-display" style={{ color: FG }}>
           {cateringHero.headline.map((l, i) => (
             <span key={l} className="block overflow-hidden">
               <motion.span
@@ -99,7 +90,7 @@ export function CateringHero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.78 }}
-          className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4"
+          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
         >
           <Link
             href={cateringHero.primaryCta.href}

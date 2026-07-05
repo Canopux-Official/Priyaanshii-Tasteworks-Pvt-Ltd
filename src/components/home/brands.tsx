@@ -124,7 +124,7 @@ export function Brands() {
                   <span className="block text-caption text-[var(--brand-apna-primary)]">
                     {apnaAdda.category}
                   </span>
-                  <div className="mt-4">
+                  <div className="mt-4 inline-flex rounded-[var(--radius-md)] bg-[#1a1714] px-4 py-3">
                     <BrandLogo brand="apna-adda" size="md" />
                   </div>
                 </div>
@@ -203,9 +203,9 @@ export function Brands() {
             <span className="mt-6 block text-caption text-[var(--brand-catering-accent)]">
               {catering.category}
             </span>
-            <h3 className="mt-3 font-display text-h2 text-text-inverse">
-              {catering.name}
-            </h3>
+            <div className="mt-4">
+              <BrandLogo brand="catering" size="md" />
+            </div>
             <p className="mt-5 text-body text-text-inverse/80">
               {catering.description}
             </p>
