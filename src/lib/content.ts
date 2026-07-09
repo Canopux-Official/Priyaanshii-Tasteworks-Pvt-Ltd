@@ -17,6 +17,10 @@ export const hero: {
   eyebrow: string;
   headline: string[];
   copy: string;
+  deliveryOffer: {
+    title: string;
+    detail: string;
+  };
 } = {
   image: {
     src: "/logos/Stone-buffet-counter.png",
@@ -25,6 +29,10 @@ export const hero: {
   eyebrow: "",
   headline: ["One Passion. Many Experiences.", "for Great Food."],
   copy: "An all-India hospitality brand — a family of experiences spanning a tea house, a family table, and a catering studio — bound together by a single belief: that the way we feed people is the way we care for them.",
+  deliveryOffer: {
+    title: "Free home delivery up to 3 km",
+    detail: "On a minimum order of ₹300",
+  },
 };
 
 export const intro: {

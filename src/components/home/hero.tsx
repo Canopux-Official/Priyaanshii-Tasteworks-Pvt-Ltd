@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { Truck } from "lucide-react";
 import { hero } from "@/lib/content";
 import { durations, easings } from "@/lib/animations";
 import { Parallax } from "@/components/motion/parallax";
@@ -83,9 +84,40 @@ export function Hero() {
           transition={{
             duration: durations.reveal,
             ease: easings.reveal,
-            delay: 0.78,
+            delay: 0.72,
           }}
-          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
+          className="mt-8"
+        >
+          <div
+            className="inline-flex max-w-sm items-start gap-3 rounded-[var(--radius-md)] border border-white/15 bg-[rgba(26,23,20,0.72)] px-4 py-3 text-left shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md sm:px-5 sm:py-4"
+            style={{ textShadow: HERO_TEXT_SHADOW }}
+          >
+            <span
+              aria-hidden
+              className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10"
+            >
+              <Truck className="h-4 w-4" style={{ color: HERO_FG }} strokeWidth={1.5} />
+            </span>
+            <div>
+              <p className="text-nav" style={{ color: HERO_FG }}>
+                {hero.deliveryOffer.title}
+              </p>
+              <p className="mt-1 text-small" style={{ color: HERO_FG_MUTED }}>
+                {hero.deliveryOffer.detail}
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: durations.reveal,
+            ease: easings.reveal,
+            delay: 0.84,
+          }}
+          className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
         >
           <Link
             href="#brands"
