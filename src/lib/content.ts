@@ -19,12 +19,12 @@ export const hero: {
   copy: string;
 } = {
   image: {
-    src: u("1414235077428-338989a2e8c0", 2000),
-    alt: "A happy family gathered around a table, enjoying a meal together",
+    src: "/logos/Stone-buffet-counter.png",
+    alt: "An elegant stone buffet counter at a Priyaanshii Tasteworks celebration",
   },
-  eyebrow: "Priyaanshii Tasteworks",
-  headline: ["One Passion.", "Many Experiences.", "for Great Food."],
-  copy: "A family of hospitality experiences — a tea house, a family table, and a catering studio — bound together by a single belief: that the way we feed people is the way we care for them.",
+  eyebrow: "",
+  headline: ["One Passion. Many Experiences.", "for Great Food."],
+  copy: "An all-India hospitality brand — a family of experiences spanning a tea house, a family table, and a catering studio — bound together by a single belief: that the way we feed people is the way we care for them.",
 };
 
 export const intro: {
@@ -96,8 +96,8 @@ export const brandFeatures: BrandFeature[] = [
   {
     index: "03",
     id: "catering",
-    name: "Priyaanshii Catering & Events",
-    category: "Catering & Event Management",
+    name: "Priyaanshii Caters & Events",
+    category: "Caters & Event Management",
     description:
       "From an intimate gathering to a wedding of a thousand, we plan, cook, and host with the same composure. Catering is where our kitchen meets your occasion — and nothing is left to chance.",
     cta: { label: "Plan Your Event", href: "/catering" },
@@ -135,8 +135,8 @@ export const experiences: Experience[] = [
     title: "Live Counters",
     caption: "Food in motion",
     image: {
-      src: u("1556910103-1c02745aae4d", 1000),
-      alt: "A live food counter with chefs serving guests at an event",
+      src: "/logos/live-counter.jpg",
+      alt: "An elegant live food counter at an outdoor catering event",
     },
   },
   {
@@ -184,7 +184,7 @@ export const services: {
     {
       id: "events",
       title: "Event Management",
-      subtitle: "Priyaanshii Catering & Events",
+      subtitle: "Priyaanshii Caters & Events",
       href: "/catering",
       ctaLabel: "Plan your event",
       items: [
@@ -207,7 +207,6 @@ export const services: {
       items: [
         { name: "Premium Teas", description: "Single-estate brews, poured with care" },
         { name: "Specialty Coffee", description: "Slow espresso and filter, made to order" },
-        { name: "Cold Coffee & Shakes", description: "Cool, creamy companions for warm afternoons" },
         { name: "Mocktails", description: "Refreshing, layered, alcohol-free" },
         { name: "Fresh Bakery", description: "Croissants, cakes, cookies, and daily bakes" },
         { name: "Light Bites", description: "Sandwiches, puffs, and savoury snacks" },
@@ -222,8 +221,7 @@ export const services: {
       href: "/apna-adda",
       ctaLabel: "Discover Apna Adda",
       items: [
-        { name: "North Indian", description: "Slow gravies, warm breads, familiar comfort" },
-        { name: "South Indian", description: "Crisp dosas, idlis, and light classics" },
+        { name: "Indian", description: "Slow gravies, warm breads, familiar comfort" },
         { name: "Tandoor & Kebabs", description: "Charred over open flame, served hot" },
         { name: "Chinese & Indo-Chinese", description: "Wok-tossed favourites for the table" },
         { name: "Biryani", description: "Layered, fragrant, and generously portioned" },
@@ -273,7 +271,6 @@ export interface GalleryImage extends ImageAsset {
 
 export const gallery: GalleryImage[] = [
   { src: u("1504674900247-0877df9cc836", 1000), alt: "A plated dish photographed from above", ratio: "portrait", span: "tall" },
-  { src: u("1517248135467-4c7edcad34c4", 1000), alt: "A restaurant interior with warm lighting", ratio: "landscape" },
   { src: u("1556679343-c7306c1976bc", 800), alt: "A cup of tea on a wooden table", ratio: "square" },
   { src: u("1519225421980-715cb0215aed", 1000), alt: "An outdoor event table set for guests", ratio: "landscape", span: "wide" },
   { src: u("1466978913421-dad2ebd01d17", 800), alt: "A barista preparing coffee", ratio: "portrait" },
@@ -291,20 +288,20 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "They catered our daughter's wedding for six hundred guests and it ran like a single, calm afternoon. Not one detail slipped. Our families are still talking about the food.",
-    author: "Anjali & Rohit Mehra",
-    role: "Wedding, 600 guests",
+      "They catered our daughter's wedding for 2500 guests and it ran like a single, calm afternoon. Not one detail slipped. Our families are still talking about the food.",
+    author: "Sasmita & Pradeep Rout",
+    role: "Wedding, 2500 guests",
   },
   {
     quote:
       "Sukoon has quietly become part of my mornings. The same warm welcome, the same perfect cup — every single day.",
-    author: "Devika Nair",
+    author: "Ipsita Mohanty",
     role: "Regular, Sukoon Tea Point",
   },
   {
     quote:
       "Apna Adda is where three generations of my family eat together. That tells you everything you need to know.",
-    author: "Suresh Kulkarni",
+    author: "Ranjan Pattnaik",
     role: "Guest, Apna Adda",
   },
 ];

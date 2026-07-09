@@ -44,8 +44,8 @@ export const apnaHero: {
     alt: "A warm, busy family restaurant dining room in the evening",
   },
   eyebrow: "Apna Adda · A Priyaanshii house",
-  headline: ["Every meal", "brings people", "together."],
-  copy: "A family restaurant in the truest sense — generous plates, familiar flavours, and rooms made for long lunches and louder dinners. Whoever you bring, there's always a place at the table.",
+  headline: ["Every bite", "brings people", "together."],
+  copy: "A family restaurant in the truest sense — generous plates, familiar flavours, and tables made for long lunches and louder dinners. Whoever you bring, there's always a place at the table.",
   primaryCta: { label: "Reserve a Table", href: "#reserve" },
   secondaryCta: { label: "Explore the Menu", href: "#cuisine" },
 };
@@ -82,17 +82,16 @@ export interface Cuisine {
 
 export const apnaCuisine: { eyebrow: string; heading: string; intro: string; categories: Cuisine[] } = {
   eyebrow: "Signature cuisine",
-  heading: "Eight kitchens, one table.",
+  heading: "Seven kitchens, one table.",
   intro:
     "From the tandoor's char to the wok's smoke, our menu travels widely and lands generously. A few of the families we cook from:",
   categories: [
-    { name: "North Indian", note: "Slow gravies, warm breads", image: { src: u("1585937421612-70a008356fbe", 1000), alt: "A rich North Indian curry served in a bowl" } },
+    { name: "Indian", note: "Slow gravies, warm breads", image: { src: u("1585937421612-70a008356fbe", 1000), alt: "A rich Indian curry served in a bowl" } },
     { name: "Chinese", note: "Wok-tossed, smoky, fast", image: { src: u("1525755662778-989d0524087e", 1000), alt: "A plate of Indo-Chinese noodles" } },
     { name: "Tandoor", note: "Charred over open flame", image: { src: u("1599487488170-d11ec9c172f0", 1000), alt: "Assorted tandoori kebabs on a platter" } },
-    { name: "South Indian", note: "Crisp, light, comforting", image: { src: u("1630383249896-424e482df921", 1000), alt: "A crisp dosa with chutneys" } },
     { name: "Biryani", note: "Layered, fragrant, unhurried", image: { src: u("1563379091339-03b21ab4a4f8", 1000), alt: "A pot of fragrant biryani" } },
-    { name: "Snacks", note: "The in-between favourites", image: { src: u("1601050690597-df0568f70950", 1000), alt: "A plate of Indian street-style snacks" } },
-    { name: "Desserts", note: "A sweet last word", image: { src: u("1606313564200-e75d5e30476c", 1000), alt: "A plated Indian dessert" } },
+    { name: "Fast Food", note: "The in-between favourites", image: { src: u("1563379926898-05f4575a45d8", 1000), alt: "A fresh snack roll on a plate" } },
+    { name: "Desserts", note: "A sweet last word", image: { src: u("1563805042-7684c019e1cb", 1000), alt: "A scoop of ice cream in a bowl" } },
     { name: "Beverages", note: "Cooling, classic, fresh", image: { src: u("1544145945-f90425340c7e", 1000), alt: "Refreshing house beverages" } },
   ],
 };
@@ -127,11 +126,6 @@ export const apnaDining: { eyebrow: string; heading: string; ways: DiningWay[] }
       body: "Good food makes for good conversation. A calmer corner when the talk turns to business.",
       image: { src: u("1517248135467-4c7edcad34c4", 1000), alt: "A bright restaurant interior suited to lunch meetings" },
     },
-    {
-      title: "Group Dining",
-      body: "Bring the whole crew. We're at our best when the room is full and the plates keep coming.",
-      image: { src: u("1555396273-367ea4eb4db5", 1000), alt: "A lively group dining together" },
-    },
   ],
 };
 
@@ -146,9 +140,9 @@ export const apnaChef: { eyebrow: string; heading: string; dishes: Dish[] } = {
   heading: "The chef's recommendations.",
   dishes: [
     {
-      name: "Dum Gosht Biryani",
+      name: "Dum Biryani",
       description: "Sealed and slow-cooked, layered with saffron rice and tender lamb.",
-      image: { src: u("1563379091339-03b21ab4a4f8", 1200), alt: "A serving of dum gosht biryani" },
+      image: { src: u("1563379091339-03b21ab4a4f8", 1200), alt: "A serving of dum biryani" },
     },
     {
       name: "Tandoori Platter",
@@ -156,9 +150,9 @@ export const apnaChef: { eyebrow: string; heading: string; dishes: Dish[] } = {
       image: { src: u("1599487488170-d11ec9c172f0", 1200), alt: "A mixed tandoori platter" },
     },
     {
-      name: "Butter Chicken & Naan",
+      name: "Butter Chicken with Indian Breads",
       description: "The one everyone orders, made the way it ought to be — rich, balanced, generous.",
-      image: { src: u("1588166524941-3bf61a9c41db", 1200), alt: "Butter chicken served with naan" },
+      image: { src: u("1585937421612-70a008356fbe", 1200), alt: "A bowl of butter chicken garnished with cream" },
     },
   ],
 };
@@ -171,14 +165,8 @@ export const apnaGallery: { eyebrow: string; heading: string; images: GalleryIma
   eyebrow: "Inside Apna Adda",
   heading: "The room, the food, the people.",
   images: [
-    { src: u("1517248135467-4c7edcad34c4", 1000), alt: "Warm restaurant interior", ratio: "portrait" },
-    { src: u("1555396273-367ea4eb4db5", 1000), alt: "Guests dining together", ratio: "landscape" },
     { src: u("1600891964092-4316c288032e", 800), alt: "A beautifully plated main course", ratio: "square" },
-    { src: u("1552566626-52f8b828add9", 1000), alt: "Set dining tables awaiting guests", ratio: "landscape" },
-    { src: u("1514933651103-005eec06c04b", 800), alt: "Evening ambience in the dining room", ratio: "portrait" },
     { src: u("1585937421612-70a008356fbe", 1000), alt: "A signature curry dish", ratio: "square" },
-    { src: u("1559339352-11d035aa65de", 1000), alt: "A relaxed dinner table", ratio: "portrait" },
-    { src: u("1467003909585-2f8a72700288", 1000), alt: "Friends sharing a meal", ratio: "landscape" },
   ],
 };
 
@@ -195,19 +183,19 @@ export const apnaReviews: { eyebrow: string; heading: string; items: Review[] } 
     {
       quote:
         "Apna Adda is where three generations of my family eat together. That tells you everything you need to know.",
-      author: "Suresh Kulkarni",
+      author: "Ranjan Pattnaik",
       role: "Guest of nine years",
     },
     {
       quote:
         "We've had every birthday here for as long as the kids can remember. They make the whole evening feel effortless.",
-      author: "Meera & Sandeep Rao",
+      author: "Madhusmita & Debasish Sahu",
       role: "Regulars",
     },
     {
       quote:
         "The biryani is the best in the city — but it's the warmth of the place that keeps bringing us back.",
-      author: "Farhan Qureshi",
+      author: "Amitava Behera",
       role: "Weekend guest",
     },
   ],
@@ -225,7 +213,7 @@ export const apnaReserve: {
   eyebrow: "Reserve your table",
   heading: "Join us for your next meal.",
   copy: "Tell us when you're coming and how many we're setting for. We'll take care of the rest — and we'll be in touch shortly to confirm.",
-  address: ["Apna Adda Cafe and Restaurant", "Randia, Barapada", "Opp. BP Petrol Pump, 756113"],
+  address: ["Apna Adda Cafe and Restaurant", "SH 53, Opposite of Bharat Petroleum", "Barapada, Randia, Bhadrak, 756113"],
   hours: [
     { days: "Monday – Friday", time: "12:00 — 23:00" },
     { days: "Saturday – Sunday", time: "11:30 — 23:30" },

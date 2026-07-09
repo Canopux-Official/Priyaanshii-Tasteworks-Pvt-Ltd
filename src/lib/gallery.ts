@@ -12,8 +12,7 @@ export type GalleryCategory =
   | "Catering"
   | "Weddings"
   | "Food"
-  | "Events"
-  | "Interiors";
+  | "Events";
 
 export const galleryCategories: GalleryCategory[] = [
   "Café",
@@ -22,7 +21,6 @@ export const galleryCategories: GalleryCategory[] = [
   "Weddings",
   "Food",
   "Events",
-  "Interiors",
 ];
 
 export interface GalleryItem {
@@ -37,8 +35,6 @@ export const galleryItems: GalleryItem[] = [
   { src: u("1495474472287-4d71bcdd2085"), alt: "A flat white with latte art on a café counter", category: "Café", ratio: "portrait" },
   { src: u("1521017432531-fbd92d768814"), alt: "Comfortable café seating by a window", category: "Café", ratio: "square" },
   { src: u("1552566626-52f8b828add9"), alt: "Warm family restaurant dining room", category: "Restaurant", ratio: "landscape" },
-  { src: u("1517248135467-4c7edcad34c4"), alt: "Restaurant interior with warm lighting", category: "Restaurant", ratio: "portrait" },
-  { src: u("1514933651103-005eec06c04b"), alt: "Evening ambience in the dining room", category: "Interiors", ratio: "square" },
   { src: u("1519225421980-715cb0215aed"), alt: "An elegantly set banquet table", category: "Catering", ratio: "landscape" },
   { src: u("1555244162-803834f70033"), alt: "A live food counter at an event", category: "Catering", ratio: "portrait" },
   { src: u("1530062845289-9109b2c9c868"), alt: "An elegantly presented buffet spread", category: "Catering", ratio: "landscape" },
@@ -52,8 +48,6 @@ export const galleryItems: GalleryItem[] = [
   { src: u("1511795409834-ef04bbd61622"), alt: "A corporate event in progress", category: "Events", ratio: "landscape" },
   { src: u("1530103862676-de8c9debad1d"), alt: "A styled birthday celebration table", category: "Events", ratio: "portrait" },
   { src: u("1517457373958-b7bdd4587205"), alt: "Guests enjoying a social gathering", category: "Events", ratio: "square" },
-  { src: u("1481833761820-0509d3217039"), alt: "Café glowing in evening light", category: "Interiors", ratio: "landscape" },
-  { src: u("1554118811-1e0d58224f24"), alt: "Warm interior with guests in conversation", category: "Interiors", ratio: "portrait" },
   { src: u("1466637574441-749b8f19452f"), alt: "Chef plating a dish with precision", category: "Food", ratio: "landscape" },
 ];
 

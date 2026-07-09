@@ -9,8 +9,11 @@ import { Parallax } from "@/components/motion/parallax";
 
 /** Always light — immune to prefers-color-scheme token inversion */
 const HERO_FG = "#faf7f2";
-const HERO_FG_MUTED = "rgba(250, 247, 242, 0.82)";
-const HERO_PANEL = "rgba(26, 23, 20, 0.88)";
+const HERO_FG_MUTED = "rgba(250, 247, 242, 0.92)";
+const HERO_TEXT_SHADOW =
+  "0 2px 12px rgba(0, 0, 0, 0.85), 0 4px 32px rgba(0, 0, 0, 0.7), 0 8px 56px rgba(0, 0, 0, 0.55)";
+const HERO_HEADLINE_SHADOW =
+  "0 2px 8px rgba(0, 0, 0, 0.95), 0 4px 24px rgba(0, 0, 0, 0.85), 0 8px 48px rgba(0, 0, 0, 0.65)";
 
 const line = {
   hidden: { opacity: 0, y: "0.6em" },
@@ -39,75 +42,59 @@ export function Hero() {
         />
       </Parallax>
 
-      <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col justify-end px-[var(--container-padding)] pb-16 sm:pb-20 lg:pb-24">
-        {/* Editorial text panel — legibility lives on the text, not the image */}
-        <div
-          className="max-w-2xl px-8 py-10 sm:px-10 sm:py-12"
-          style={{ backgroundColor: HERO_PANEL }}
+      <div className="relative z-10 mx-auto flex h-full max-w-[var(--container-wide)] flex-col items-center justify-center px-[var(--container-padding)] text-center">
+        <h1
+          className="mx-auto max-w-5xl font-display text-display max-sm:text-[clamp(1.65rem,6.5vw,2.75rem)]"
+          style={{ color: HERO_FG }}
         >
-          <motion.span
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: durations.slow, ease: easings.out }}
-            className="text-caption"
-            style={{ color: HERO_FG_MUTED }}
-          >
-            {hero.eyebrow}
-          </motion.span>
+          {hero.headline.map((l, i) => (
+            <span key={l} className="block overflow-hidden">
+              <motion.span
+                custom={i}
+                variants={line}
+                initial="hidden"
+                animate="visible"
+                className="block sm:whitespace-nowrap"
+                style={{ color: HERO_FG, textShadow: HERO_HEADLINE_SHADOW }}
+              >
+                {l}
+              </motion.span>
+            </span>
+          ))}
+        </h1>
 
-          <h1
-            className="mt-5 max-w-[16ch] font-display text-display"
-            style={{ color: HERO_FG }}
-          >
-            {hero.headline.map((l, i) => (
-              <span key={l} className="block overflow-hidden">
-                <motion.span
-                  custom={i}
-                  variants={line}
-                  initial="hidden"
-                  animate="visible"
-                  className="block"
-                  style={{ color: HERO_FG }}
-                >
-                  {l}
-                </motion.span>
-              </span>
-            ))}
-          </h1>
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: durations.reveal,
+            ease: easings.reveal,
+            delay: 0.6,
+          }}
+          className="mx-auto mt-7 max-w-[46ch] text-body-lg"
+          style={{ color: HERO_FG_MUTED, textShadow: HERO_TEXT_SHADOW }}
+        >
+          {hero.copy}
+        </motion.p>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: durations.reveal,
-              ease: easings.reveal,
-              delay: 0.6,
-            }}
-            className="mt-7 max-w-[46ch] text-body-lg"
-            style={{ color: HERO_FG_MUTED }}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: durations.reveal,
+            ease: easings.reveal,
+            delay: 0.78,
+          }}
+          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
+        >
+          <Link
+            href="#brands"
+            className="inline-flex h-12 items-center justify-center rounded-[var(--radius-md)] px-7 text-button uppercase tracking-[0.04em] shadow-[0_4px_24px_rgba(0,0,0,0.45)] transition-colors hover:opacity-90"
+            style={{ backgroundColor: HERO_FG, color: "#2c2418" }}
           >
-            {hero.copy}
-          </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{
-              duration: durations.reveal,
-              ease: easings.reveal,
-              delay: 0.78,
-            }}
-            className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4"
-          >
-            <Link
-              href="#brands"
-              className="inline-flex h-12 items-center justify-center rounded-[var(--radius-md)] px-7 text-button uppercase tracking-[0.04em] transition-colors hover:opacity-90"
-              style={{ backgroundColor: HERO_FG, color: "#2c2418" }}
-            >
-              Explore Our Brands
-            </Link>
-          </motion.div>
-        </div>
+            Explore Our Brands
+          </Link>
+        </motion.div>
       </div>
     </section>
   );

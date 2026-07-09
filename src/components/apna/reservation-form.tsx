@@ -218,7 +218,7 @@ export function ReservationForm() {
 
       <div className="pt-2">
         <Button type="submit" size="lg" disabled={isSubmitting}>
-          {isSubmitting ? "Sending…" : "Request Reservation"}
+          {isSubmitting ? "Sending…" : "Feedback"}
         </Button>
         <p className="mt-4 text-small text-text-muted">
           We&apos;ll call to confirm. No payment is taken online.

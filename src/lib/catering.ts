@@ -1,5 +1,5 @@
 /**
- * Priyaanshii Catering & Event Management — page content model.
+ * Priyaanshii Caters & Event Management — page content model.
  * Curated photography (Unsplash) as production stand-ins;
  * replace `src` values with the team's own event photography when available.
  */
@@ -25,6 +25,7 @@ export const cateringNav = {
   links: [
     { label: "Approach", href: "#approach" },
     { label: "Events", href: "#events" },
+    { label: "Menu", href: "#menu" },
     { label: "Portfolio", href: "#portfolio" },
     { label: "Inquiry", href: "#inquiry" },
     { label: "All Brands", href: "/#brands" },
@@ -44,9 +45,9 @@ export const cateringHero: {
     src: u("1519225421980-715cb0215aed", 2000),
     alt: "An elegantly styled event table set with refined detail",
   },
-  eyebrow: "Priyaanshii Catering & Event Management",
+  eyebrow: "Priyaanshii Caters & Event Management",
   headline: ["Creating moments", "worth", "remembering."],
-  copy: "From intimate gatherings to celebrations of a thousand, we design complete event experiences — exceptional food, flawless service, and the quiet confidence that everything is handled.",
+  copy: "Challenge us with your biggest celebration. We'll meet it with exceptional cuisine, meticulous planning, and service that exceeds every expectation.",
   primaryCta: { label: "Plan Your Event", href: "#inquiry" },
   secondaryCta: { label: "Request a Proposal", href: "#inquiry" },
 };
@@ -89,9 +90,9 @@ export const cateringEvents: { eyebrow: string; heading: string; intro: string; 
   intro:
     "Whatever the gathering, our work is to make it feel inevitable — as though it could only ever have happened this way.",
   categories: [
-    { name: "Weddings", note: "The day of days, orchestrated", image: { src: u("1519741497674-611481863552", 1000), alt: "An elegant wedding reception setup" } },
-    { name: "Receptions", note: "Arrivals, toasts, and grandeur", image: { src: u("1464366400600-7168b8af9bc3", 1000), alt: "A refined reception venue" } },
-    { name: "Engagement Ceremonies", note: "Where it all begins", image: { src: u("1583939003579-730e3918a45a", 1000), alt: "An intimate engagement celebration table" } },
+    { name: "Weddings", note: "The day of days, orchestrated", image: { src: "/logos/Indian-Wedding.jpg", alt: "An Indian wedding celebration" } },
+    { name: "Receptions", note: "Arrivals, toasts, and grandeur", image: { src: "/logos/Indian-Catering-2.jpg", alt: "A refined reception catering spread" } },
+    { name: "Engagement Ceremonies", note: "Where it all begins", image: { src: u("1665960213508-48f07086d49c", 1000), alt: "A couple in traditional Indian attire at an engagement ceremony" } },
     { name: "Birthday Celebrations", note: "Milestones made memorable", image: { src: u("1530103862676-de8c9debad1d", 1000), alt: "A styled birthday celebration" } },
     { name: "Corporate Events", note: "Polished, punctual, professional", image: { src: u("1511795409834-ef04bbd61622", 1000), alt: "A corporate event in progress" } },
     { name: "Social Gatherings", note: "Good company, well fed", image: { src: u("1517457373958-b7bdd4587205", 1000), alt: "Guests enjoying a social gathering" } },
@@ -118,7 +119,7 @@ export const cateringCulinary: { eyebrow: string; heading: string; features: Cul
     {
       title: "Live counters",
       body: "Theatre and freshness in equal measure — dishes finished in front of your guests.",
-      image: { src: u("1556910103-1c02745aae4d", 1000), alt: "A live cooking counter at an event" },
+      image: { src: "/logos/live-counter.jpg", alt: "An elegant live food counter at an outdoor catering event" },
     },
     {
       title: "Buffet presentation",
@@ -160,13 +161,14 @@ export const cateringPortfolio: { eyebrow: string; heading: string; images: Gall
   eyebrow: "Selected work",
   heading: "A portfolio of occasions.",
   images: [
+    { src: "/logos/Indian-Catering-1.jpg", alt: "Indian catering spread at a celebration", ratio: "landscape" },
+    { src: "/logos/Indian-Catering-2.jpg", alt: "Traditional Indian dishes served at an event", ratio: "portrait" },
+    { src: "/logos/Indian-Catering-3.jpg", alt: "Elegant Indian catering presentation", ratio: "landscape" },
     { src: u("1519225421980-715cb0215aed", 1000), alt: "A wedding setup with refined table settings", ratio: "landscape" },
-    { src: u("1464366400600-7168b8af9bc3", 800), alt: "A reception venue dressed for guests", ratio: "portrait" },
     { src: u("1555244162-803834f70033", 800), alt: "A live food counter at an event", ratio: "square" },
     { src: u("1530062845289-9109b2c9c868", 1000), alt: "An elegant buffet arrangement", ratio: "landscape" },
     { src: u("1492684223066-81342ee5ff30", 800), alt: "A detailed table setting", ratio: "portrait" },
     { src: u("1511795409834-ef04bbd61622", 800), alt: "A corporate gathering in progress", ratio: "square" },
-    { src: u("1583939003579-730e3918a45a", 1000), alt: "Event décor detail", ratio: "landscape" },
     { src: u("1517457373958-b7bdd4587205", 800), alt: "Guests enjoying the experience", ratio: "portrait" },
   ],
 };
@@ -201,23 +203,33 @@ export const cateringTestimonials: { eyebrow: string; heading: string; items: Te
   items: [
     {
       quote:
-        "They catered our daughter's wedding for six hundred guests and it ran like a single, calm afternoon. Not one detail slipped.",
-      author: "Anjali & Rohit Mehra",
-      role: "Wedding · 600 guests",
+        "They catered our daughter's wedding for 2500 guests and it ran like a single, calm afternoon. Not one detail slipped.",
+      author: "Sasmita & Pradeep Rout",
+      role: "Wedding · 2500 guests",
     },
     {
       quote:
         "Our annual conference has never run so smoothly. Professional, punctual, and genuinely warm with every delegate.",
-      author: "Priya Desai",
+      author: "Swagatika Mishra",
       role: "Head of Events, Meridian Group",
     },
     {
       quote:
         "From the first meeting we felt in safe hands. They thought of things we hadn't, and handled everything with grace.",
-      author: "The Iyer Family",
+      author: "The Swain Family",
       role: "Anniversary celebration",
     },
   ],
+};
+
+export const cateringMenu: {
+  eyebrow: string;
+  heading: string;
+  message: string;
+} = {
+  eyebrow: "Our menus",
+  heading: "Composed for every occasion.",
+  message: "Will update soon.",
 };
 
 export const cateringInquiry: {
@@ -246,7 +258,7 @@ export const cateringFinalCta: {
   copy: "Every great occasion starts with a single conversation. Tell us what you're imagining, and we'll help you bring it to life.",
   cta: { label: "Start Planning", href: "#inquiry" },
   image: {
-    src: u("1464366400600-7168b8af9bc3", 2000),
-    alt: "An elegant evening event glowing under warm light",
+    src: "/logos/Indian-Catering-3.jpg",
+    alt: "An elegant Indian catering celebration",
   },
 };

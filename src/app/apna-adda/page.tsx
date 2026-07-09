@@ -17,12 +17,12 @@ import {
 } from "@/components/seo/structured-data";
 
 export const metadata: Metadata = {
-  title: "Apna Adda — Every meal brings people together",
+  title: "Apna Adda — Every bite brings people together",
   description:
     "Apna Adda is a modern family restaurant for gatherings big and small — generous plates, familiar flavours, and a warm welcome. Reserve a table, part of Priyaanshii Tasteworks.",
   alternates: { canonical: "/apna-adda" },
   openGraph: {
-    title: "Apna Adda — Every meal brings people together",
+    title: "Apna Adda — Every bite brings people together",
     description:
       "A modern family restaurant for gatherings big and small — generous plates, familiar flavours, and a warm welcome.",
     url: "/apna-adda",
@@ -48,13 +48,12 @@ export default function ApnaAddaPage() {
       <LocalBusinessSchema
         type="Restaurant"
         name="Apna Adda"
-        description="A modern family restaurant serving North Indian, Chinese, Tandoor, South Indian, and Biryani in a warm, welcoming setting."
+        description="A modern family restaurant serving Indian, Chinese, Tandoor, and Biryani in a warm, welcoming setting."
         path="/apna-adda"
         servesCuisine={[
-          "North Indian",
+          "Indian",
           "Chinese",
           "Tandoor",
-          "South Indian",
           "Biryani",
         ]}
         priceRange="₹₹"

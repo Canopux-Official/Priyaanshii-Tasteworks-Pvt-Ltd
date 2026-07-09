@@ -2,7 +2,7 @@ import Image from "next/image";
 import { apnaDining } from "@/lib/apna";
 import { Reveal } from "@/components/motion/reveal";
 
-const [family, birthday, weekend, lunch, group] = apnaDining.ways;
+const [family, birthday, weekend, lunch] = apnaDining.ways;
 
 function Img({
   src,
@@ -78,17 +78,6 @@ export function ApnaDining() {
             <Img src={lunch.image.src} alt={lunch.image.alt} ratio="aspect-[16/10]" />
           </Reveal>
         </div>
-
-        {/* Block D — full-bleed wide with caption beneath */}
-        <Reveal className="mt-20 lg:mt-28">
-          <Img src={group.image.src} alt={group.image.alt} ratio="aspect-[21/9]" />
-          <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
-            <h3 className="font-display text-h3">{group.title}</h3>
-            <p className="max-w-[44ch] text-body text-text-secondary">
-              {group.body}
-            </p>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

@@ -51,7 +51,7 @@ export default function OpengraphImage() {
               fontFamily: "sans-serif",
             }}
           >
-            Sukoon Tea Point · Apna Adda · Priyaanshii Catering & Events
+            Sukoon Tea Point · Apna Adda · Priyaanshii Caters & Events
           </div>
         </div>
       </div>

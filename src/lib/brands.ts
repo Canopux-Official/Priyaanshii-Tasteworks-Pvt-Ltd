@@ -27,7 +27,7 @@ export const brandLogos: Record<
   },
   catering: {
     src: "/logos/priyaanshii-catering-events.png",
-    alt: "Priyaanshii Catering and Event Management",
+    alt: "Priyaanshii Caters and Event Management",
     width: 1029,
     height: 1024,
   },
@@ -57,7 +57,7 @@ export const brands: Record<BrandId, Brand> = {
   },
   catering: {
     id: "catering",
-    name: "Priyaanshii Catering & Events",
+    name: "Priyaanshii Caters & Events",
     tagline: "Celebrations, thoughtfully served",
     description:
       "Premium catering and event management for occasions that matter.",

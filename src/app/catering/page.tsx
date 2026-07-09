@@ -4,6 +4,7 @@ import { Footer } from "@/components/site/footer";
 import { CateringHero } from "@/components/catering/catering-hero";
 import { CateringApproach } from "@/components/catering/catering-approach";
 import { CateringEvents } from "@/components/catering/catering-events";
+import { CateringMenu } from "@/components/catering/catering-menu";
 import { CateringCulinary } from "@/components/catering/catering-culinary";
 import { CateringJourney } from "@/components/catering/catering-journey";
 import { CateringPortfolio } from "@/components/catering/catering-portfolio";
@@ -18,12 +19,12 @@ import {
 } from "@/components/seo/structured-data";
 
 export const metadata: Metadata = {
-  title: "Priyaanshii Catering & Event Management — Creating moments worth remembering",
+  title: "Priyaanshii Caters & Event Management — Creating moments worth remembering",
   description:
     "Premium catering and complete event management for celebrations of every scale — weddings, receptions, corporate events, and private functions. Exceptional food and flawless execution from Priyaanshii Tasteworks.",
   alternates: { canonical: "/catering" },
   openGraph: {
-    title: "Priyaanshii Catering & Event Management",
+    title: "Priyaanshii Caters & Event Management",
     description:
       "Premium catering and complete event management for celebrations of every scale.",
     url: "/catering",
@@ -38,6 +39,7 @@ export default function CateringPage() {
         <CateringHero />
         <CateringApproach />
         <CateringEvents />
+        <CateringMenu />
         <CateringCulinary />
         <CateringJourney />
         <CateringPortfolio />
@@ -49,16 +51,16 @@ export default function CateringPage() {
       <Footer />
       <LocalBusinessSchema
         type="FoodEstablishment"
-        name="Priyaanshii Catering & Event Management"
+        name="Priyaanshii Caters & Event Management"
         description="Premium catering and complete event management for weddings, receptions, corporate events, and private functions."
         path="/catering"
-        servesCuisine={["Multi-cuisine", "North Indian", "Chinese", "Continental"]}
+        servesCuisine={["Multi-cuisine", "Indian", "Chinese", "Continental"]}
         priceRange="₹₹₹"
       />
       <BreadcrumbSchema
         items={[
           { name: "Home", path: "/" },
-          { name: "Catering & Events", path: "/catering" },
+          { name: "Caters & Events", path: "/catering" },
         ]}
       />
     </>

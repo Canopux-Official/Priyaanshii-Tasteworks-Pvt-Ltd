@@ -100,8 +100,8 @@ export const aboutBrands: { eyebrow: string; heading: string; items: BrandSummar
     },
     {
       index: "03",
-      name: "Priyaanshii Catering & Events",
-      category: "Catering & Event Management",
+      name: "Priyaanshii Caters & Events",
+      category: "Caters & Event Management",
       description: "Complete event experiences, planned and hosted with composure.",
       href: "/catering",
       image: { src: u("1519225421980-715cb0215aed", 1000), alt: "An elegantly set catering banquet" },

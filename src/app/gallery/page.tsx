@@ -9,12 +9,12 @@ import { galleryHero } from "@/lib/gallery";
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "A visual journey across Priyaanshii Tasteworks — our café, family restaurant, catering, weddings, food, events, and interiors.",
+    "A visual journey across Priyaanshii Tasteworks — our café, family restaurant, catering, weddings, food, and events.",
   alternates: { canonical: "/gallery" },
   openGraph: {
     title: "Gallery | Priyaanshii Tasteworks",
     description:
-      "A visual journey across our café, restaurant, catering, weddings, food, events, and interiors.",
+      "A visual journey across our café, restaurant, catering, weddings, food, and events.",
     url: "/gallery",
   },
 };

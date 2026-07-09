@@ -95,22 +95,12 @@ export const sukoonDrinks: { eyebrow: string; heading: string; categories: Drink
       image: { src: u("1495474472287-4d71bcdd2085", 1000), alt: "A freshly poured flat white with latte art" },
     },
     {
-      name: "Cold Coffee",
-      note: "Smooth, chilled, quietly indulgent",
-      image: { src: u("1461023058943-07fcbe16d735", 1000), alt: "A tall glass of iced cold coffee" },
-    },
-    {
       name: "Mocktails",
       note: "Bright, botanical, alcohol-free",
       image: {
         src: u("1654796604714-ecfb64903d8a", 1000),
         alt: "A tall glass of orange mocktail with fresh garnish",
       },
-    },
-    {
-      name: "Milkshakes",
-      note: "Thick, generous, unapologetic",
-      image: { src: u("1572490122747-3968b75cc699", 1000), alt: "A creamy milkshake topped in a tall glass" },
     },
     {
       name: "Seasonal Specials",
@@ -146,29 +136,6 @@ export const sukoonBites: {
     { name: "Savoury puffs", description: "A flaky companion to your afternoon tea" },
     { name: "Cakes & slices", description: "A small, rotating selection of the day's bakes" },
     { name: "Cookies", description: "The kind you break in half to share" },
-  ],
-};
-
-export interface GalleryImage extends ImageAsset {
-  ratio: "portrait" | "landscape" | "square";
-}
-
-export const sukoonAmbience: {
-  eyebrow: string;
-  heading: string;
-  copy: string;
-  images: GalleryImage[];
-} = {
-  eyebrow: "The room itself",
-  heading: "Made for slowing down.",
-  copy: "Soft seating, warm light, and corners that invite you to stay — by day, a sunlit retreat; by evening, a gentle glow.",
-  images: [
-    { src: u("1521017432531-fbd92d768814", 1000), alt: "Comfortable café seating by a large window", ratio: "portrait" },
-    { src: u("1554118811-1e0d58224f24", 1000), alt: "Warm café interior with people in conversation", ratio: "landscape" },
-    { src: u("1442512595331-e89e73853f31", 800), alt: "A barista at the espresso machine", ratio: "square" },
-    { src: u("1559305616-3f99cd43e353", 1000), alt: "Friends talking over coffee at a café table", ratio: "landscape" },
-    { src: u("1481833761820-0509d3217039", 800), alt: "Café interior glowing in evening light", ratio: "portrait" },
-    { src: u("1525610553991-2bede1a236e2", 1000), alt: "Detail of a coffee being poured", ratio: "square" },
   ],
 };
 
@@ -214,19 +181,19 @@ export const sukoonTestimonials: SukoonTestimonial[] = [
   {
     quote:
       "Sukoon has quietly become part of my mornings. The same warm welcome, the same perfect cup — every single day.",
-    author: "Devika Nair",
+    author: "Ipsita Mohanty",
     role: "Three years a regular",
   },
   {
     quote:
       "I've written half a book in that corner by the window. It's the only café where no one minds how long you stay.",
-    author: "Arjun Sethi",
+    author: "Subhransu Nayak",
     role: "Writer & regular",
   },
   {
     quote:
       "We meet here every Sunday. It's become our family's little ritual — unhurried and always lovely.",
-    author: "The Kapoor family",
+    author: "The Das Family",
     role: "Weekend guests",
   },
 ];
@@ -243,7 +210,7 @@ export const sukoonVisit: {
 } = {
   eyebrow: "Find us",
   heading: "Visit Sukoon.",
-  address: ["Sukoon Tea Point", "Randia, Barapada", "Opp. BP Petrol Pump, 756113"],
+  address: ["Sukoon Tea Point", "SH 53, Opposite of Bharat Petroleum", "Barapada, Randia, Bhadrak, 756113"],
   hours: [
     { days: "Monday – Thursday", time: "8:00 — 22:30" },
     { days: "Friday – Saturday", time: "8:00 — 23:30" },

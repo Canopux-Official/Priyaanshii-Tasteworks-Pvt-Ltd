@@ -63,7 +63,7 @@ export const privacySections: { intro: string; sections: LegalSection[] } = {
 };
 
 export const termsSections: { intro: string; sections: LegalSection[] } = {
-  intro: `These Terms & Conditions govern your use of the ${siteConfig.legalName} website and the services we provide across Sukoon Tea Point, Apna Adda, and Priyaanshii Catering & Event Management. By using our website or engaging our services, you agree to these terms.`,
+  intro: `These Terms & Conditions govern your use of the ${siteConfig.legalName} website and the services we provide across Sukoon Tea Point, Apna Adda, and Priyaanshii Caters & Event Management. By using our website or engaging our services, you agree to these terms.`,
   sections: [
     {
       heading: "Use of Our Website",
@@ -78,7 +78,7 @@ export const termsSections: { intro: string; sections: LegalSection[] } = {
       ],
     },
     {
-      heading: "Catering & Event Services",
+      heading: "Caters & Event Services",
       paragraphs: [
         "Event services are subject to a separate written agreement detailing scope, menus, pricing, timelines, and cancellation terms. In the event of any conflict, that agreement prevails over these general terms.",
       ],

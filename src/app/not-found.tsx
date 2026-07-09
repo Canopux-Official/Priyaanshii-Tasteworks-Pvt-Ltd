@@ -46,7 +46,7 @@ export default function NotFound() {
                 {[
                   { label: "Sukoon Tea Point", href: "/sukoon" },
                   { label: "Apna Adda", href: "/apna-adda" },
-                  { label: "Catering & Events", href: "/catering" },
+                  { label: "Caters & Events", href: "/catering" },
                   { label: "Gallery", href: "/gallery" },
                 ].map((link) => (
                   <li key={link.href}>

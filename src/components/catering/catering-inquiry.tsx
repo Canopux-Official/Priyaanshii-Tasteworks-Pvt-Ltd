@@ -61,7 +61,7 @@ export function CateringInquiry() {
                 variant="inline"
                 aspectClass="aspect-[16/9]"
                 className="mt-10"
-                title="Map showing the location of Priyaanshii Catering & Events"
+                title="Map showing the location of Priyaanshii Caters & Events"
               />
             </Reveal>
           </div>

@@ -5,7 +5,6 @@ import { SukoonHero } from "@/components/sukoon/sukoon-hero";
 import { SukoonExperience } from "@/components/sukoon/sukoon-experience";
 import { SukoonDrinks } from "@/components/sukoon/sukoon-drinks";
 import { SukoonBites } from "@/components/sukoon/sukoon-bites";
-import { SukoonAmbience } from "@/components/sukoon/sukoon-ambience";
 import { SukoonReturns } from "@/components/sukoon/sukoon-returns";
 import { SukoonTestimonials } from "@/components/sukoon/sukoon-testimonials";
 import { SukoonVisit } from "@/components/sukoon/sukoon-visit";
@@ -38,7 +37,6 @@ export default function SukoonPage() {
         <SukoonExperience />
         <SukoonDrinks />
         <SukoonBites />
-        <SukoonAmbience />
         <SukoonReturns />
         <SukoonTestimonials />
         <SukoonVisit />

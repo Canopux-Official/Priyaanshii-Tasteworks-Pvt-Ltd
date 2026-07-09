@@ -2,6 +2,7 @@ import { MapPin, Clock, Phone, Mail, Car } from "lucide-react";
 import { sukoonVisit, sukoonOnLight } from "@/lib/sukoon";
 import { Reveal } from "@/components/motion/reveal";
 import { LocationMap } from "@/components/site/location-map";
+import { FeedbackForm } from "@/components/site/feedback-form";
 
 export function SukoonVisit() {
   return (
@@ -140,6 +141,23 @@ export function SukoonVisit() {
             />
           </Reveal>
         </div>
+
+        <Reveal delay={0.1} className="mt-14 lg:mt-16">
+          <div className="mx-auto max-w-2xl border border-border bg-surface-elevated p-6 sm:p-8 lg:p-10">
+            <h3
+              className="font-display text-h3"
+              style={{ color: sukoonOnLight.text }}
+            >
+              Share your feedback
+            </h3>
+            <p className="mt-2 text-body" style={{ color: sukoonOnLight.textSecondary }}>
+              Tell us how your visit was — we&apos;d love to hear from you.
+            </p>
+            <div className="mt-8">
+              <FeedbackForm />
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

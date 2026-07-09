@@ -10,7 +10,7 @@ export const siteConfig = {
   shortDescription:
     "A family of hospitality experiences — crafted with warmth, served with care.",
   description:
-    "Priyaanshii Tasteworks is a premium hospitality group home to three brands — Sukoon Tea Point, Apna Adda, and Priyaanshii Catering & Event Management.",
+    "Priyaanshii Tasteworks is a premium hospitality group home to three brands — Sukoon Tea Point, Apna Adda, and Priyaanshii Caters & Event Management.",
   // Used for canonical URLs, sitemap, Open Graph. Override via NEXT_PUBLIC_SITE_URL.
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
@@ -28,8 +28,8 @@ export const siteConfig = {
     phone: "+91 9699821829",
     phoneHref: "+919699821829",
     address: {
-      line1: "Randia, Barapada",
-      line2: "Opp. BP Petrol Pump",
+      line1: "SH 53, Opposite of Bharat Petroleum",
+      line2: "Barapada, Randia, Bhadrak",
       region: "Odisha",
       postalCode: "756113",
       country: "India",
@@ -86,7 +86,7 @@ export const footerNav: {
     links: [
       { label: "Sukoon Tea Point", href: "/sukoon" },
       { label: "Apna Adda", href: "/apna-adda" },
-      { label: "Priyaanshii Catering & Events", href: "/catering" },
+      { label: "Priyaanshii Caters & Events", href: "/catering" },
     ],
   },
   quickLinks: {

@@ -37,7 +37,7 @@ type FormValues = z.infer<typeof schema>;
 
 const topics = [
   "General Enquiry",
-  "Catering & Events",
+  "Caters & Events",
   "Table Reservation",
   "Feedback",
   "Careers",
