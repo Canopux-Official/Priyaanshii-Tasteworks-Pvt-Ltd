@@ -255,16 +255,27 @@
 /* ─── Mobile Typography Scale ─────────────────────────────────── */
 @media (max-width: 767px) {
   :root {
-    --text-display-size: 2.75rem;
-    --text-h1-size: 2.25rem;
-    --text-h2-size: 1.75rem;
-    --text-h3-size: 1.25rem;
+    --text-display-size: 2.5rem;
+    --text-h1-size: 2rem;
+    --text-h2-size: 1.625rem;
+    --text-h3-size: 1.2rem;
     --text-h4-size: 1rem;
+    --text-body-lg-size: 1rem;
 
     --container-padding: var(--space-4);
     --section-gap-sm: var(--space-12);
     --section-gap-md: var(--space-16);
     --section-gap-lg: var(--space-24);
     --section-gap-xl: var(--space-32);
+  }
+}
+
+@media (max-width: 479px) {
+  :root {
+    --text-display-size: 2rem;
+    --text-h1-size: 1.75rem;
+    --text-h2-size: 1.5rem;
+    --text-h3-size: 1.125rem;
+    --text-nav-size: 0.72rem;
   }
 }

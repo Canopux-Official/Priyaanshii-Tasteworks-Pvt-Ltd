@@ -36,9 +36,9 @@ export function Footer() {
   return (
     <footer className="border-t border-border bg-background">
       <div className="mx-auto max-w-[var(--container-max)] px-[var(--container-padding)] py-16 lg:py-20">
-        <div className="grid grid-cols-2 gap-x-8 gap-y-12 sm:grid-cols-3 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-12">
           {/* Wordmark + statement + social */}
-          <div className="col-span-2 sm:col-span-3 lg:col-span-4">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link
               href="/"
               className="inline-flex transition-opacity hover:opacity-85"
@@ -72,7 +72,7 @@ export function Footer() {
           </div>
 
           {/* Contact */}
-          <div className="col-span-2 sm:col-span-1 lg:col-span-2">
+          <div className="sm:col-span-1 lg:col-span-2">
             <h2 className="text-caption text-text-muted">Contact</h2>
             <address className="mt-5 space-y-3 not-italic">
               <p className="text-small text-text-secondary">

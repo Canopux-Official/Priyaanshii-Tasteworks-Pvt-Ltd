@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import { siteConfig } from "@/lib/site";
@@ -42,6 +42,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: "/logos/priyaanshii-tasteworks.png",
+    shortcut: "/logos/priyaanshii-tasteworks.png",
+    apple: "/logos/priyaanshii-tasteworks.png",
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -67,6 +72,12 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -77,7 +88,7 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${hankenGrotesk.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">
+      <body className="flex min-h-full flex-col overflow-x-hidden font-sans">
         {children}
         <OrganizationSchema />
       </body>

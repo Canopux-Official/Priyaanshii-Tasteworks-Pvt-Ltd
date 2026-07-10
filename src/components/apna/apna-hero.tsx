@@ -27,7 +27,7 @@ const line = {
 
 export function ApnaHero() {
   return (
-    <section className="relative flex h-[100svh] min-h-[640px] w-full items-center justify-center overflow-hidden">
+    <section className="relative flex min-h-[100dvh] w-full items-center justify-center overflow-hidden pt-20 pb-10 sm:h-[100svh] sm:min-h-[640px] sm:pt-0 sm:pb-0">
       <Parallax className="absolute inset-0" amount={50}>
         <Image
           src={apnaHero.image.src}
@@ -59,7 +59,7 @@ export function ApnaHero() {
           <BrandLogo brand="apna-adda" size="hero" />
         </motion.div>
 
-        <h1 className="max-w-[18ch] font-display text-display" style={{ color: FG }}>
+        <h1 className="w-full max-w-[20ch] font-display text-[clamp(1.75rem,7vw,4.5rem)] leading-[1.08] tracking-[-0.03em]" style={{ color: FG }}>
           {apnaHero.headline.map((l, i) => (
             <span key={l} className="block overflow-hidden">
               <motion.span
@@ -90,11 +90,11 @@ export function ApnaHero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.72 }}
-          className="mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
+          className="mt-8 flex w-full flex-col items-stretch justify-center gap-4 sm:mt-9 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8 sm:gap-y-4"
         >
           <Link
             href={apnaHero.primaryCta.href}
-            className="inline-flex h-12 items-center justify-center rounded-[var(--radius-md)] px-7 text-button uppercase tracking-[0.04em] transition-transform hover:-translate-y-0.5"
+            className="inline-flex h-12 w-full items-center justify-center rounded-[var(--radius-md)] px-7 text-button uppercase tracking-[0.04em] transition-transform hover:-translate-y-0.5 sm:w-auto"
             style={{ backgroundColor: "var(--brand-apna-accent)", color: "#2b1812" }}
           >
             {apnaHero.primaryCta.label}

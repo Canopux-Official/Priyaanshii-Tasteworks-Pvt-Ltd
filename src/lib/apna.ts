@@ -165,8 +165,8 @@ export const apnaGallery: { eyebrow: string; heading: string; images: GalleryIma
   eyebrow: "Inside Apna Adda",
   heading: "The room, the food, the people.",
   images: [
-    { src: u("1600891964092-4316c288032e", 800), alt: "A beautifully plated main course", ratio: "square" },
-    { src: u("1585937421612-70a008356fbe", 1000), alt: "A signature curry dish", ratio: "square" },
+    { src: "/logos/Apna-Adda-Image-1.jpg", alt: "Apna Adda dining space", ratio: "landscape" },
+    { src: "/logos/Apna-Adda-Image-2.jpg", alt: "Apna Adda food and hospitality", ratio: "portrait" },
   ],
 };
 

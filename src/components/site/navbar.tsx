@@ -109,7 +109,7 @@ export function Navbar({
       <nav
         aria-label="Primary"
         className={cn(
-          "relative mx-auto flex w-full max-w-[var(--container-wide)] items-center justify-between px-[var(--container-padding)] transition-[height] duration-300",
+          "relative mx-auto flex w-full max-w-[var(--container-wide)] items-center justify-between gap-3 px-[var(--container-padding)] transition-[height] duration-300",
           scrolled ? "h-16" : "h-20",
         )}
       >
@@ -205,65 +205,82 @@ export function Navbar({
 
       <AnimatePresence>
         {open && (
-          <motion.div
-            id="mobile-menu"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: durations.normal, ease: easings.out }}
-            className={cn(
-              "fixed inset-0 z-40 bg-background lg:hidden",
-              scrolled ? "top-16" : "top-20",
-            )}
-          >
-            <motion.ul
-              className="flex flex-col gap-1 px-[var(--container-padding)] py-6"
-              initial="hidden"
-              animate="visible"
-              variants={{
-                visible: {
-                  transition: { staggerChildren: 0.05, delayChildren: 0.04 },
-                },
-              }}
+          <>
+            <motion.button
+              type="button"
+              aria-label="Close menu"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: durations.normal, ease: easings.out }}
+              className="fixed inset-0 z-[60] bg-black/65 lg:hidden"
+              onClick={() => setOpen(false)}
+            />
+            <motion.div
+              id="mobile-menu"
+              role="dialog"
+              aria-modal="true"
+              aria-label="Site navigation"
+              initial={{ opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -12 }}
+              transition={{ duration: durations.normal, ease: easings.out }}
+              className={cn(
+                "fixed inset-x-0 bottom-0 z-[70] overflow-y-auto overscroll-contain bg-[var(--color-background)] shadow-[0_-8px_32px_rgba(0,0,0,0.12)] lg:hidden",
+                scrolled ? "top-16" : "top-20",
+              )}
             >
-              {links.map((link) => (
+              <motion.ul
+                className="flex flex-col gap-1 px-[var(--container-padding)] py-6"
+                initial="hidden"
+                animate="visible"
+                variants={{
+                  visible: {
+                    transition: { staggerChildren: 0.05, delayChildren: 0.04 },
+                  },
+                }}
+              >
+                {links.map((link) => (
+                  <motion.li
+                    key={link.href}
+                    variants={{
+                      hidden: { opacity: 0, y: 12 },
+                      visible: { opacity: 1, y: 0 },
+                    }}
+                  >
+                    <Link
+                      href={link.href}
+                      aria-current={isActive(link.href) ? "page" : undefined}
+                      className={cn(
+                        "flex items-center justify-between border-b border-border-subtle py-4 font-display text-h3 transition-colors",
+                        isActive(link.href)
+                          ? "text-foreground"
+                          : "text-text-secondary",
+                      )}
+                      onClick={() => setOpen(false)}
+                    >
+                      {link.label}
+                    </Link>
+                  </motion.li>
+                ))}
                 <motion.li
-                  key={link.href}
+                  className="pt-6"
                   variants={{
                     hidden: { opacity: 0, y: 12 },
                     visible: { opacity: 1, y: 0 },
                   }}
                 >
                   <Link
-                    href={link.href}
-                    aria-current={isActive(link.href) ? "page" : undefined}
-                    className={cn(
-                      "flex items-center justify-between border-b border-border-subtle py-4 font-display text-h3 transition-colors",
-                      isActive(link.href)
-                        ? "text-foreground"
-                        : "text-text-secondary",
-                    )}
+                    href={cta.href}
+                    className="inline-flex h-12 w-full items-center justify-center rounded-[var(--radius-md)] bg-primary px-6 text-button uppercase tracking-[0.04em] text-primary-foreground"
+                    onClick={() => setOpen(false)}
                   >
-                    {link.label}
+                    {cta.label}
                   </Link>
                 </motion.li>
-              ))}
-              <motion.li
-                className="pt-6"
-                variants={{
-                  hidden: { opacity: 0, y: 12 },
-                  visible: { opacity: 1, y: 0 },
-                }}
-              >
-                <Link
-                  href={cta.href}
-                  className="inline-flex h-12 w-full items-center justify-center rounded-[var(--radius-md)] bg-primary px-6 text-button uppercase tracking-[0.04em] text-primary-foreground"
-                >
-                  {cta.label}
-                </Link>
-              </motion.li>
-            </motion.ul>
-          </motion.div>
+              </motion.ul>
+            </motion.div>
+          </>
         )}
       </AnimatePresence>
     </header>

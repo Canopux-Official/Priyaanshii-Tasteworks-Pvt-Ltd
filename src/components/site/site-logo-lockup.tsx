@@ -40,8 +40,8 @@ export function SiteLogoLockup({
         className={cn(
           "font-display font-bold uppercase leading-tight tracking-[0.08em]",
           isNav
-            ? "text-[0.65rem] sm:text-[0.72rem]"
-            : "text-[0.75rem] sm:text-[0.82rem]",
+            ? "hidden min-[420px]:inline text-[0.62rem] sm:text-[0.72rem]"
+            : "text-[0.7rem] sm:text-[0.82rem]",
           onLight && "text-foreground",
         )}
         style={

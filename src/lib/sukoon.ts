@@ -65,8 +65,8 @@ export const sukoonExperience: {
     "Come to work, to meet, to read, or simply to do nothing at all. Whatever brings you in, you will leave a little lighter than you arrived.",
   ],
   image: {
-    src: u("1453614512568-c4024d13c247", 1400),
-    alt: "A barista carefully preparing a pour-over coffee",
+    src: "/logos/Apna-Adda-Image-2.jpg",
+    alt: "Sukoon Tea Point café atmosphere",
   },
   detailImage: {
     src: u("1564890369478-c89ca6d9cde9", 900),
