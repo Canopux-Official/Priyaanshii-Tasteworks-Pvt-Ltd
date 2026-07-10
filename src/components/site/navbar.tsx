@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -37,7 +37,7 @@ export function Navbar({
 
   useEffect(() => setMounted(true), []);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -146,7 +146,7 @@ export function Navbar({
     <>
       <header
         className={cn(
-          "fixed inset-x-0 top-0 transition-[background-color,border-color] duration-300",
+          "fixed inset-x-0 top-0 w-full max-w-[100vw] overflow-x-clip transition-[background-color,border-color] duration-300",
           open ? "z-[220]" : "z-50",
           onLight
             ? "border-b border-border-subtle bg-background/95 backdrop-blur-md"
@@ -178,9 +178,10 @@ export function Navbar({
         <nav
           aria-label="Primary"
           className={cn(
-            "relative mx-auto flex w-full max-w-[var(--container-wide)] items-center justify-between gap-4 transition-[height] duration-300",
+            "relative mx-auto grid w-full max-w-[var(--container-wide)] grid-cols-[minmax(0,1fr)_auto] items-center gap-3",
             "pl-[max(1rem,var(--container-padding))] pr-[max(1rem,var(--container-padding))]",
-            scrolled ? "h-16" : "h-20",
+            "h-16 max-lg:transition-none lg:flex lg:justify-between lg:gap-4 lg:transition-[height] lg:duration-300",
+            scrolled ? "lg:h-16" : "lg:h-20",
           )}
         >
           <Link
@@ -189,14 +190,14 @@ export function Navbar({
             aria-hidden={!showBrand}
             tabIndex={showBrand ? undefined : -1}
             className={cn(
-              "inline-flex min-w-0 shrink transition-opacity duration-300 hover:opacity-85",
+              "col-start-1 row-start-1 inline-flex min-h-10 min-w-10 shrink transition-opacity duration-300 hover:opacity-85",
               !showBrand && "pointer-events-none opacity-0",
             )}
           >
             <SiteLogoLockup variant="nav" onLight={onLight} priority />
           </Link>
 
-          <ul className="hidden items-center gap-9 lg:flex">
+          <ul className="hidden items-center gap-9 lg:order-2 lg:flex">
             {links.map((link) => {
               const active = isActive(link.href);
               return (
@@ -231,7 +232,7 @@ export function Navbar({
             })}
           </ul>
 
-          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <div className="col-start-2 row-start-1 flex shrink-0 items-center justify-self-end gap-2 sm:gap-3 lg:order-3">
             <Link
               href={cta.href}
               className={cn(

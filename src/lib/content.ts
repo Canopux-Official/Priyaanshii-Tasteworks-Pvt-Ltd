@@ -155,7 +155,7 @@ export const experiences: Experience[] = [
   {
     title: "Wedding Reception",
     caption: "The day of days",
-    image: { src: u("1464366400600-7168b8af9bc3", 1000), alt: "A wedding reception venue dressed for guests" },
+    image: { src: "/logos/Indian-Wedding.jpg", alt: "An Indian wedding celebration" },
   },
   {
     title: "Corporate Event",
@@ -282,8 +282,9 @@ export const gallery: GalleryImage[] = [
   { src: u("1556679343-c7306c1976bc", 800), alt: "A cup of tea on a wooden table", ratio: "square" },
   { src: u("1519225421980-715cb0215aed", 1000), alt: "An outdoor event table set for guests", ratio: "landscape", span: "wide" },
   { src: u("1466978913421-dad2ebd01d17", 800), alt: "A barista preparing coffee", ratio: "portrait" },
-  { src: u("1555244162-803834f70033", 1000), alt: "An elegantly plated catering dish", ratio: "square" },
-  { src: u("1464366400600-7168b8af9bc3", 1000), alt: "A wedding catering setup", ratio: "portrait", span: "tall" },
+  { src: "/logos/Indian-Wedding.jpg", alt: "An Indian wedding celebration", ratio: "portrait", span: "tall" },
+  { src: "/logos/Apna-Adda-Image-1.jpg", alt: "Apna Adda dining space", ratio: "landscape" },
+  { src: "/logos/Apna-Adda-Image-2.jpg", alt: "Apna Adda food and hospitality", ratio: "portrait" },
   { src: u("1414235077428-338989a2e8c0", 1000), alt: "Guests dining together", ratio: "landscape" },
 ];
 

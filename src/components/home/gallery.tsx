@@ -23,7 +23,7 @@ export function Gallery() {
           </Reveal>
           <Reveal delay={0.1}>
             <Link
-              href="#gallery"
+              href="/gallery"
               className="group inline-flex items-center gap-2 text-nav text-foreground transition-opacity hover:opacity-70"
             >
               View Full Gallery

@@ -2,11 +2,10 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { Truck } from "lucide-react";
 import { hero } from "@/lib/content";
-import { durations, easings } from "@/lib/animations";
-import { Parallax } from "@/components/motion/parallax";
+import { easings } from "@/lib/animations";
 
 /** Always light — immune to prefers-color-scheme token inversion */
 const HERO_FG = "#faf7f2";
@@ -16,23 +15,17 @@ const HERO_TEXT_SHADOW =
 const HERO_HEADLINE_SHADOW =
   "0 2px 8px rgba(0, 0, 0, 0.95), 0 4px 24px rgba(0, 0, 0, 0.85), 0 8px 48px rgba(0, 0, 0, 0.65)";
 
-const line = {
-  hidden: { opacity: 0, y: "0.6em" },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: durations.reveal,
-      ease: easings.reveal,
-      delay: 0.15 + i * 0.12,
-    },
-  }),
+const enter = {
+  duration: 0.35,
+  ease: easings.reveal,
 };
 
 export function Hero() {
+  const reduceMotion = useReducedMotion();
+
   return (
-    <section className="relative flex min-h-[100dvh] w-full items-center overflow-hidden pt-20 pb-10 sm:h-[100svh] sm:min-h-[640px] sm:pt-0 sm:pb-0">
-      <Parallax className="absolute inset-0" amount={50}>
+    <section className="relative flex min-h-[100dvh] w-full items-center overflow-hidden pt-16 pb-10 sm:h-[100svh] sm:min-h-[640px] sm:pt-0 sm:pb-0">
+      <div className="absolute inset-0">
         <Image
           src={hero.image.src}
           alt={hero.image.alt}
@@ -41,7 +34,7 @@ export function Hero() {
           sizes="100vw"
           className="object-cover"
         />
-      </Parallax>
+      </div>
 
       <div
         aria-hidden
@@ -49,34 +42,28 @@ export function Hero() {
       />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-wide)] flex-col items-center justify-center px-[var(--container-padding)] text-center">
-        <h1
+        <motion.h1
+          initial={reduceMotion ? false : { opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ ...enter, delay: reduceMotion ? 0 : 0.04 }}
           className="mx-auto w-full max-w-5xl font-display text-[clamp(1.75rem,7vw,4.5rem)] leading-[1.08] tracking-[-0.03em]"
           style={{ color: HERO_FG }}
         >
-          {hero.headline.map((l, i) => (
-            <span key={l} className="block overflow-hidden">
-              <motion.span
-                custom={i}
-                variants={line}
-                initial="hidden"
-                animate="visible"
-                className="block"
-                style={{ color: HERO_FG, textShadow: HERO_HEADLINE_SHADOW }}
-              >
-                {l}
-              </motion.span>
+          {hero.headline.map((l) => (
+            <span
+              key={l}
+              className="block"
+              style={{ color: HERO_FG, textShadow: HERO_HEADLINE_SHADOW }}
+            >
+              {l}
             </span>
           ))}
-        </h1>
+        </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 16 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: durations.reveal,
-            ease: easings.reveal,
-            delay: 0.6,
-          }}
+          transition={{ ...enter, delay: reduceMotion ? 0 : 0.12 }}
           className="mx-auto mt-5 max-w-[46ch] text-body-lg sm:mt-7"
           style={{ color: HERO_FG_MUTED, textShadow: HERO_TEXT_SHADOW }}
         >
@@ -84,13 +71,9 @@ export function Hero() {
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: durations.reveal,
-            ease: easings.reveal,
-            delay: 0.72,
-          }}
+          transition={{ ...enter, delay: reduceMotion ? 0 : 0.18 }}
           className="mt-6 w-full sm:mt-8 sm:w-auto"
         >
           <div
@@ -115,13 +98,9 @@ export function Hero() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 16 }}
+          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: durations.reveal,
-            ease: easings.reveal,
-            delay: 0.84,
-          }}
+          transition={{ ...enter, delay: reduceMotion ? 0 : 0.24 }}
           className="mt-6 flex w-full flex-wrap items-center justify-center gap-x-8 gap-y-4 sm:mt-8 sm:w-auto"
         >
           <Link
