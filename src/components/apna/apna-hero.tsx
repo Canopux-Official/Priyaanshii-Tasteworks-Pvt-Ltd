@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Truck } from "lucide-react";
 import { apnaHero } from "@/lib/apna";
 import { durations, easings } from "@/lib/animations";
 import { Parallax } from "@/components/motion/parallax";
@@ -27,7 +27,7 @@ const line = {
 
 export function ApnaHero() {
   return (
-    <section className="relative flex min-h-[100dvh] w-full items-center justify-center overflow-hidden pt-20 pb-10 sm:h-[100svh] sm:min-h-[640px] sm:pt-0 sm:pb-0">
+    <section className="relative flex min-h-[100dvh] w-full items-center justify-center overflow-hidden pt-20 pb-10 sm:h-[100svh] sm:min-h-[640px] sm:pt-20 sm:pb-0">
       <Parallax className="absolute inset-0" amount={50}>
         <Image
           src={apnaHero.image.src}
@@ -49,12 +49,12 @@ export function ApnaHero() {
         }}
       />
 
-      <div className="relative z-10 mx-auto flex max-w-[var(--container-max)] flex-col items-center px-[var(--container-padding)] text-center">
+      <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-max)] flex-col items-center px-[var(--container-padding)] text-center">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: durations.slow, ease: easings.out }}
-          className="mb-8"
+          className="mb-6 mt-2"
         >
           <BrandLogo brand="apna-adda" size="hero" />
         </motion.div>
@@ -89,7 +89,31 @@ export function ApnaHero() {
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.72 }}
+          transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.62 }}
+          className="mt-7 w-full sm:w-auto"
+        >
+          <div className="mx-auto flex w-full max-w-md items-start gap-3 rounded-[var(--radius-md)] border border-white/15 bg-[rgba(40,24,18,0.78)] px-4 py-3 text-left shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md sm:max-w-sm sm:px-5 sm:py-4">
+            <span
+              aria-hidden
+              className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10"
+            >
+              <Truck className="h-4 w-4" style={{ color: FG }} strokeWidth={1.5} />
+            </span>
+            <div>
+              <p className="text-nav" style={{ color: FG }}>
+                {apnaHero.deliveryOffer.title}
+              </p>
+              <p className="mt-1 text-small" style={{ color: FG_MUTED }}>
+                {apnaHero.deliveryOffer.detail}
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: durations.reveal, ease: easings.reveal, delay: 0.78 }}
           className="mt-8 flex w-full flex-col items-stretch justify-center gap-4 sm:mt-9 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8 sm:gap-y-4"
         >
           <Link

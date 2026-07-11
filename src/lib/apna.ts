@@ -38,16 +38,21 @@ export const apnaHero: {
   copy: string;
   primaryCta: { label: string; href: string };
   secondaryCta: { label: string; href: string };
+  deliveryOffer: { title: string; detail: string };
 } = {
   image: {
     src: u("1552566626-52f8b828add9", 2000),
     alt: "A warm, busy family restaurant dining room in the evening",
   },
   eyebrow: "Apna Adda · A Priyaanshii house",
-  headline: ["Every bite", "brings people", "together."],
+  headline: ["Every bite brings", "people together."],
   copy: "A family restaurant in the truest sense — generous plates, familiar flavours, and tables made for long lunches and louder dinners. Whoever you bring, there's always a place at the table.",
   primaryCta: { label: "Reserve a Table", href: "#reserve" },
   secondaryCta: { label: "Explore the Menu", href: "#cuisine" },
+  deliveryOffer: {
+    title: "Free home delivery up to 3 km",
+    detail: "On a minimum order of ₹300",
+  },
 };
 
 export const apnaStory: {

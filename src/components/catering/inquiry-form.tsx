@@ -231,7 +231,7 @@ export function InquiryForm() {
 
       <div className="pt-2">
         <Button type="submit" size="lg" disabled={isSubmitting}>
-          {isSubmitting ? "Sending…" : "Submit Quote"}
+          {isSubmitting ? "Sending…" : "Submit Request"}
         </Button>
         <p className="mt-4 text-small text-text-muted">
           We respond within one business day. No obligation.

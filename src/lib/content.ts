@@ -45,7 +45,7 @@ export const intro: {
   eyebrow: "Who we are",
   heading: "Hospitality is not a service we provide. It is the way we live.",
   paragraphs: [
-    "Priyaanshii Tasteworks began with a simple table and an open kitchen. Over the years it grew into three distinct houses, each with its own rhythm, yet each shaped by the same hands and the same standards.",
+    "Priyaanshii Tasteworks begin with a simple table and an open kitchen. Over the years it grew into three distinct houses, each with its own rhythm, yet each shaped by the same hands and the same standards.",
     "We source carefully, cook honestly, and host generously. Whether it is the first cup of the morning or a celebration that gathers a thousand guests, the intention never changes — to make people feel genuinely looked after.",
   ],
   image: {

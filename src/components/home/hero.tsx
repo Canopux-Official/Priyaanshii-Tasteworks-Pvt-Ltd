@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
-import { Truck } from "lucide-react";
 import { hero } from "@/lib/content";
 import { easings } from "@/lib/animations";
 
@@ -74,33 +73,6 @@ export function Hero() {
           initial={reduceMotion ? false : { opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ ...enter, delay: reduceMotion ? 0 : 0.18 }}
-          className="mt-6 w-full sm:mt-8 sm:w-auto"
-        >
-          <div
-            className="mx-auto flex w-full max-w-md items-start gap-3 rounded-[var(--radius-md)] border border-white/15 bg-[rgba(26,23,20,0.82)] px-4 py-3 text-left shadow-[0_8px_32px_rgba(0,0,0,0.35)] backdrop-blur-md sm:max-w-sm sm:px-5 sm:py-4"
-            style={{ textShadow: HERO_TEXT_SHADOW }}
-          >
-            <span
-              aria-hidden
-              className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/10"
-            >
-              <Truck className="h-4 w-4" style={{ color: HERO_FG }} strokeWidth={1.5} />
-            </span>
-            <div>
-              <p className="text-nav" style={{ color: HERO_FG }}>
-                {hero.deliveryOffer.title}
-              </p>
-              <p className="mt-1 text-small" style={{ color: HERO_FG_MUTED }}>
-                {hero.deliveryOffer.detail}
-              </p>
-            </div>
-          </div>
-        </motion.div>
-
-        <motion.div
-          initial={reduceMotion ? false : { opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ ...enter, delay: reduceMotion ? 0 : 0.24 }}
           className="mt-6 flex w-full flex-wrap items-center justify-center gap-x-8 gap-y-4 sm:mt-8 sm:w-auto"
         >
           <Link

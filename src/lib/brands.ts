@@ -26,7 +26,7 @@ export const brandLogos: Record<
     height: 863,
   },
   catering: {
-    src: "/logos/priyaanshii-catering-events.png",
+    src: "/logos/Priyaanshii Caters & Event Management logo.png",
     alt: "Priyaanshii Caters and Event Management",
     width: 1029,
     height: 1024,

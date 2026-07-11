@@ -23,8 +23,8 @@ export const siteConfig = {
     height: 1124,
   },
   contact: {
-    email: "hello@priyaanshiitasteworks.com",
-    eventsEmail: "events@priyaanshiitasteworks.com",
+    email: "admin@priyanshiitasteworks.in",
+    eventsEmail: "admin@priyanshiitasteworks.in",
     phone: "+91 9699821829",
     phoneHref: "+919699821829",
     address: {
