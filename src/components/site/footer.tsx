@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { siteConfig, footerNav, legalLinks } from "@/lib/site";
 import { SocialLinks } from "./social-links";
@@ -112,6 +113,25 @@ export function Footer() {
               </li>
             ))}
           </ul>
+        </div>
+
+        <div className="mt-6 flex items-center justify-center gap-2 border-t border-border-subtle pt-6">
+          <span className="text-caption text-text-muted">Maintained by</span>
+          <a
+            href="https://canopux.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center opacity-70 transition-opacity hover:opacity-100"
+            aria-label="Canopux"
+          >
+            <Image
+              src="/logos/CANOPUX.png"
+              alt="Canopux"
+              width={80}
+              height={24}
+              className="h-5 w-auto object-contain"
+            />
+          </a>
         </div>
       </div>
     </footer>
